@@ -27,6 +27,59 @@ class WordServiceTests: XCTestCase {
         XCTAssertFalse(wordService.words.isEmpty)
     }
 
+    func testWordsDataHasNoExamples() {
+        wordService.loadWords()
+        XCTAssertFalse(wordService.words.isEmpty)
+        for word in wordService.words {
+            XCTAssertTrue(word.examples.isEmpty, "Expected no examples for \(word.oldNorseWord)")
+        }
+    }
+
+    func testWordsDataHasNoDuplicateHeadwords() {
+        wordService.loadWords()
+        let headwords = wordService.words.map { $0.oldNorseWord }
+        XCTAssertEqual(Set(headwords).count, headwords.count)
+        let lowercasedHeadwords = headwords.map { $0.lowercased() }
+        XCTAssertEqual(Set(lowercasedHeadwords).count, lowercasedHeadwords.count)
+    }
+
+    func testWordsDataHasNoInflectedHeadwords() {
+        wordService.loadWords()
+        let headwords = Set(wordService.words.map { $0.oldNorseWord })
+        for inflected in ["eru", "eigu", "kunnu", "megu", "unnu", "þat"] {
+            XCTAssertFalse(headwords.contains(inflected), "Unexpected inflected headword: \(inflected)")
+        }
+    }
+
+    func testParticipleGlossesArePastNotPresent() {
+        wordService.loadWords()
+        let byHeadword = Dictionary(uniqueKeysWithValues: wordService.words.map { ($0.oldNorseWord, $0) })
+
+        let dainn = byHeadword["dáinn"]
+        XCTAssertNotNil(dainn)
+        XCTAssertEqual(dainn?.type, .participle)
+        XCTAssertEqual(dainn?.englishTranslation, "dead, deceased")
+        XCTAssertFalse(dainn?.englishTranslation.lowercased().contains("dying") ?? true)
+
+        let etinn = byHeadword["etinn"]
+        XCTAssertNotNil(etinn)
+        XCTAssertEqual(etinn?.type, .participle)
+        XCTAssertEqual(etinn?.englishTranslation, "eaten, consumed")
+        XCTAssertFalse(etinn?.englishTranslation.lowercased().contains("eating") ?? true)
+
+        let punctuation = CharacterSet(charactersIn: ",.;:()")
+        for word in wordService.words where word.type == .participle {
+            let tokens = word.englishTranslation
+                .lowercased()
+                .split(whereSeparator: { $0.isWhitespace })
+                .map { String($0).trimmingCharacters(in: punctuation) }
+            XCTAssertFalse(
+                tokens.contains(where: { $0.hasSuffix("ing") }),
+                "Past participle \(word.oldNorseWord) has present-participle gloss: \(word.englishTranslation)"
+            )
+        }
+    }
+
     func testFilterWords() {
         // Load the words data
         wordService.loadWords()
