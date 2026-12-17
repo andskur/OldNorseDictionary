@@ -847,11 +847,11 @@
     },
     {
         "oldNorseWord": "máttr",
-        "englishTranslation": "power, might; able, powerful",
-        "russianTranslation": "сила, мощь; способный, могущественный",
+        "englishTranslation": "power, might",
+        "russianTranslation": "сила, мощь",
         "type": "noun",
         "gender": "masculine",
-        "definition": "Power, might, physical or mental strength; as a participle, having ability or power.",
+        "definition": "The ability to do something or act in a particular way; physical or mental strength.",
         "examples": [],
         "nounForms": {
             "second": "máttar",
@@ -916,17 +916,15 @@
     },
     {
         "oldNorseWord": "norðr",
-        "englishTranslation": "north; northward, in the north",
-        "russianTranslation": "север; на север, на севере",
+        "englishTranslation": "north",
+        "russianTranslation": "север",
         "type": "noun",
         "gender": "neuter",
-        "definition": "The northern direction or region; as an adverb, toward or in the north.",
+        "definition": "The direction in which a compass needle normally points, toward the horizon on the left side when one is facing east.",
         "examples": [],
         "nounForms": {
             "second": "norðrs"
-        },
-        "comparative": "norðarr",
-        "comparison": "norðarst"
+        }
     },
     {
         "oldNorseWord": "ráð",
@@ -1103,17 +1101,15 @@
     },
     {
         "oldNorseWord": "vestr",
-        "englishTranslation": "west; westward, in the west",
-        "russianTranslation": "запад; на запад, на западе",
+        "englishTranslation": "west",
+        "russianTranslation": "запад",
         "type": "noun",
         "gender": "neuter",
-        "definition": "The western direction or region; as an adverb, toward or in the west.",
+        "definition": "The direction or point on the horizon where the sun sets at the equinoxes, opposite to the east.",
         "examples": [],
         "nounForms": {
             "second": "vestrs"
-        },
-        "comparative": "vestarr",
-        "comparison": "vestarst"
+        }
     },
     {
         "oldNorseWord": "dóttir",
@@ -1646,18 +1642,16 @@
     },
     {
         "oldNorseWord": "suðr",
-        "englishTranslation": "south; southward, in the south",
-        "russianTranslation": "юг; на юг, на юге",
+        "englishTranslation": "south",
+        "russianTranslation": "юг",
         "type": "noun",
         "gender": "masculine",
-        "definition": "The southern direction or region; as an adverb, toward or in the south.",
+        "definition": "The direction toward the point of the horizon 90° clockwise from east, or the point on the horizon itself.",
         "examples": [],
         "base": "suðr",
         "nounForms": {
             "second": "suðrs"
-        },
-        "comparative": "sunnarr",
-        "comparison": "sunnarst"
+        }
     },
     {
         "oldNorseWord": "vár",
@@ -1900,13 +1894,13 @@
     },
     {
         "oldNorseWord": "á",
-        "englishTranslation": "river; on, in",
-        "russianTranslation": "река; на, в",
+        "englishTranslation": "river",
+        "russianTranslation": "река",
         "type": "noun",
         "gender": "feminine",
         "base": "á",
         "declension": "a",
-        "definition": "A river or stream; as a preposition, on, in, or upon.",
+        "definition": "A large natural stream of water flowing in a channel to the sea, a lake, or another river.",
         "examples": [],
         "nounForms": {
             "second": "ár",
@@ -1930,13 +1924,13 @@
     },
     {
         "oldNorseWord": "heiðr",
-        "englishTranslation": "heath, moor; clear, bright",
-        "russianTranslation": "пустошь, степь; чистый, ясный",
+        "englishTranslation": "heath, moor",
+        "russianTranslation": "пустошь, степь",
         "type": "noun",
         "gender": "feminine",
         "base": "heiðj",
         "declension": "a",
-        "definition": "A tract of open uncultivated land or moor; as an adjective, clear or bright.",
+        "definition": "A tract of open uncultivated land, especially one covered with heather.",
         "examples": [],
         "nounForms": {
             "second": "heiðar",
@@ -2790,6 +2784,21 @@
         }
     },
     {
+        "oldNorseWord": "bera",
+        "englishTranslation": "she-bear",
+        "russianTranslation": "медведица",
+        "type": "noun",
+        "gender": "feminine",
+        "base": "bera",
+        "declension": "a",
+        "definition": "A female bear.",
+        "examples": [],
+        "nounForms": {
+            "second": "beru",
+            "third": "berur"
+        }
+    },
+    {
         "oldNorseWord": "björg",
         "englishTranslation": "help, support",
         "russianTranslation": "помощь, поддержка",
@@ -3102,6 +3111,20 @@
             "third": "farar"
         },
         "declension": "a"
+    },
+    {
+        "oldNorseWord": "ganga",
+        "englishTranslation": "walking, stroll",
+        "russianTranslation": "ходьба, прогулка",
+        "type": "noun",
+        "gender": "feminine",
+        "definition": "The act of traveling or moving on foot.",
+        "examples": [],
+        "base": "ganga",
+        "nounForms": {
+            "second": "göngu",
+            "third": "göngur"
+        }
     },
     {
         "oldNorseWord": "helga",
@@ -5581,6 +5604,76 @@
         "examples": []
     },
     {
+        "oldNorseWord": "sjá",
+        "englishTranslation": "this, that",
+        "russianTranslation": "этот, тот",
+        "type": "pronoun",
+        "definition": "Used to identify a specific person or thing observed or heard by the speaker; the nearer or more immediate of two or more.",
+        "examples": [],
+        "numbers": {
+            "singular": {
+                "masculine": true,
+                "feminine": true,
+                "neuter": true
+            },
+            "plural": {
+                "masculine": true,
+                "feminine": true,
+                "neuter": true
+            }
+        },
+        "gendersCases": {
+            "nominative": {
+                "singular": {
+                    "masculine": "sjá",
+                    "neuter": "þetta",
+                    "feminine": "sjá"
+                },
+                "plural": {
+                    "masculine": "þessir",
+                    "neuter": "þessi",
+                    "feminine": "þessar"
+                }
+            },
+            "accusative": {
+                "singular": {
+                    "masculine": "þenna",
+                    "neuter": "þetta",
+                    "feminine": "þessa"
+                },
+                "plural": {
+                    "masculine": "þessa",
+                    "neuter": "þessi",
+                    "feminine": "þessar"
+                }
+            },
+            "dative": {
+                "singular": {
+                    "masculine": "þeima",
+                    "neuter": "þessu",
+                    "feminine": "þessari"
+                },
+                "plural": {
+                    "masculine": "þessum",
+                    "neuter": "þessum",
+                    "feminine": "þessum"
+                }
+            },
+            "genitive": {
+                "singular": {
+                    "masculine": "þessa",
+                    "neuter": "þessa",
+                    "feminine": "þessarar"
+                },
+                "plural": {
+                    "masculine": "þessara",
+                    "neuter": "þessara",
+                    "feminine": "þessara"
+                }
+            }
+        }
+    },
+    {
         "oldNorseWord": "fimm",
         "englishTranslation": "five",
         "russianTranslation": "пять",
@@ -5733,6 +5826,14 @@
         "examples": []
     },
     {
+        "oldNorseWord": "til",
+        "englishTranslation": "also, still",
+        "russianTranslation": "также, ещё",
+        "type": "adverb",
+        "definition": "In addition; besides; up to a particular point, degree, or extent.",
+        "examples": []
+    },
+    {
         "oldNorseWord": "svá",
         "englishTranslation": "so, thus",
         "russianTranslation": "так, затем",
@@ -5813,6 +5914,26 @@
         "examples": []
     },
     {
+        "oldNorseWord": "norðr",
+        "englishTranslation": "northward, in the north",
+        "russianTranslation": "на север, на севере",
+        "type": "adverb",
+        "comparative": "norðarr",
+        "comparison": "norðarst",
+        "definition": "Toward or in the northern part or direction.",
+        "examples": []
+    },
+    {
+        "oldNorseWord": "vestr",
+        "englishTranslation": "westward, in the west",
+        "russianTranslation": "на запад, на западе",
+        "type": "adverb",
+        "comparative": "vestarr",
+        "comparison": "vestarst",
+        "definition": "Toward or in the western part or direction.",
+        "examples": []
+    },
+    {
         "oldNorseWord": "þaðan",
         "englishTranslation": "from there",
         "russianTranslation": "оттуда",
@@ -5849,11 +5970,27 @@
         "examples": []
     },
     {
+        "oldNorseWord": "eftir",
+        "englishTranslation": "after, afterwards",
+        "russianTranslation": "потом, затем",
+        "type": "adverb",
+        "definition": "Subsequent to a time or event; later in time or sequence.",
+        "examples": []
+    },
+    {
         "oldNorseWord": "áðr",
         "englishTranslation": "before, earlier",
         "russianTranslation": "раньше, ранее",
         "type": "adverb",
         "definition": "Prior to a certain time; earlier or previously.",
+        "examples": []
+    },
+    {
+        "oldNorseWord": "innan",
+        "englishTranslation": "inside, within",
+        "russianTranslation": "изнутри, внутри",
+        "type": "adverb",
+        "definition": "In the interior; on the inside.",
         "examples": []
     },
     {
@@ -5865,6 +6002,16 @@
         "comparison": "ofarst",
         "definition": "Towards a higher place or position; upwards.",
         "examples": []
+    },
+    {
+        "oldNorseWord": "suðr",
+        "englishTranslation": "southward, in the south",
+        "russianTranslation": "на юг, на юге",
+        "type": "adverb",
+        "definition": "Toward or in the southern part or direction.",
+        "examples": [],
+        "comparative": "sunnarr",
+        "comparison": "sunnarst"
     },
     {
         "oldNorseWord": "út",
@@ -6016,6 +6163,14 @@
         "type": "conjunction"
     },
     {
+        "oldNorseWord": "at",
+        "englishTranslation": "that",
+        "russianTranslation": "что, чтобы",
+        "type": "conjunction",
+        "definition": "Introduces a clause of purpose or a subordinate clause.",
+        "examples": []
+    },
+    {
         "oldNorseWord": "því at",
         "englishTranslation": "because",
         "russianTranslation": "потому что, так как",
@@ -6128,6 +6283,14 @@
         "examples": []
     },
     {
+        "oldNorseWord": "á",
+        "englishTranslation": "on, in",
+        "russianTranslation": "на, в",
+        "type": "preposition",
+        "definition": "Expressing location or time, often with the sense of being in contact with or attached to something.",
+        "examples": []
+    },
+    {
         "oldNorseWord": "úr",
         "englishTranslation": "out of, from",
         "russianTranslation": "из, вне",
@@ -6145,10 +6308,10 @@
     },
     {
         "oldNorseWord": "til",
-        "englishTranslation": "to, for; besides, too",
-        "russianTranslation": "к, для; также, ещё",
+        "englishTranslation": "to, for",
+        "russianTranslation": "к, для",
         "type": "preposition",
-        "definition": "Expressing direction, purpose, or relation (to, for); as an adverb, besides, too, or still.",
+        "definition": "Expressing motion in the direction of; indicating the purpose or goal.",
         "examples": []
     },
     {
@@ -6217,18 +6380,18 @@
     },
     {
         "oldNorseWord": "at",
-        "englishTranslation": "at, during; that",
-        "russianTranslation": "в, при, во время; что, чтобы",
+        "englishTranslation": "at, during",
+        "russianTranslation": "в, во время",
         "type": "preposition",
-        "definition": "Indicating location, time, or direction (at, during); as a conjunction, that (introducing a clause).",
+        "definition": "Indicating a location or a particular point in time.",
         "examples": []
     },
     {
         "oldNorseWord": "eftir",
-        "englishTranslation": "after, following, afterwards",
-        "russianTranslation": "за, после, по; потом, затем",
+        "englishTranslation": "after, following",
+        "russianTranslation": "за, после, по",
         "type": "preposition",
-        "definition": "Following in time, place, or order; as an adverb, after or afterwards.",
+        "definition": "Indicating a sequence in time or space; following in time, place, or order.",
         "examples": []
     },
     {
@@ -6281,11 +6444,78 @@
     },
     {
         "oldNorseWord": "innan",
-        "englishTranslation": "within, inside, during",
-        "russianTranslation": "внутри, изнутри; в течение, до",
+        "englishTranslation": "within, during",
+        "russianTranslation": "в течение, до",
         "type": "preposition",
-        "definition": "Inside the limits of space or time (within, during); as an adverb, inside or from within.",
+        "definition": "Inside the limits of; in the duration of.",
         "examples": []
+    },
+    {
+        "oldNorseWord": "vera",
+        "englishTranslation": "to be",
+        "russianTranslation": "быть, являться",
+        "definition": "To exist, be, or happen.",
+        "examples": [],
+        "type": "verb",
+        "conjugation": {
+            "singular": {
+                "firstPerson": "em",
+                "secondPerson": "ert",
+                "thirdPerson": "er"
+            },
+            "plural": {
+                "firstPerson": "erum",
+                "secondPerson": "eruð",
+                "thirdPerson": "eru"
+            }
+        },
+        "subjenctive": {
+            "singular": {
+                "firstPerson": "sjá",
+                "secondPerson": "sér",
+                "thirdPerson": "sé"
+            },
+            "plural": {
+                "firstPerson": "sém",
+                "secondPerson": "séð",
+                "thirdPerson": "sé"
+            }
+        },
+        "verbForms": {
+            "infinitive": "vera",
+            "first": "eru",
+            "second": "em",
+            "third": "váru",
+            "fourth": "var",
+            "fifth": "væra"
+        }
+    },
+    {
+        "oldNorseWord": "eiga",
+        "englishTranslation": "to own, to possess, to have",
+        "russianTranslation": "владеть, обладать, иметь",
+        "definition": "To own, possess, or have.",
+        "examples": [],
+        "type": "verb",
+        "conjugation": {
+            "singular": {
+                "thirdPerson": "á",
+                "secondPerson": "átt"
+            },
+            "plural": {
+                "firstPerson": "eigum",
+                "secondPerson": "eiguð",
+                "thirdPerson": "eigu"
+            }
+        },
+        "verbForms": {
+            "infinitive": "eiga",
+            "first": "eigu",
+            "second": "á",
+            "third": "áttu",
+            "fourth": "átta",
+            "fifth": "ætta"
+        }
     },
     {
         "oldNorseWord": "hafa",
@@ -6339,9 +6569,9 @@
     },
     {
         "oldNorseWord": "sjá",
-        "englishTranslation": "to see, to look; this, that",
-        "russianTranslation": "видеть, смотреть; этот, тот",
-        "definition": "To perceive with the eyes or look; as a demonstrative pronoun, this or that.",
+        "englishTranslation": "to see, to look",
+        "russianTranslation": "видеть, смотреть",
+        "definition": "To perceive with the eyes; to look at.",
         "examples": [],
         "type": "verb",
         "conjugation": {
@@ -6767,9 +6997,9 @@
     },
     {
         "oldNorseWord": "brenna",
-        "englishTranslation": "to burn, to blaze, to ignite",
-        "russianTranslation": "гореть, пылать; жечь, сжигать",
-        "definition": "To undergo combustion or blaze with fire; to set something on fire or consume with fire.",
+        "englishTranslation": "to burn, to blaze",
+        "russianTranslation": "гореть, пылать",
+        "definition": "Intransitive strong verb: to burn, blaze, or undergo combustion.",
         "examples": [],
         "type": "verb",
         "verbForms": {
@@ -6827,9 +7057,9 @@
     },
     {
         "oldNorseWord": "ganga",
-        "englishTranslation": "to go, to walk; walking, stroll",
-        "russianTranslation": "идти, ходить; ходьба, прогулка",
-        "definition": "To walk or go on foot; as a noun, the act of walking or a stroll.",
+        "englishTranslation": "to go, to walk",
+        "russianTranslation": "идти, ходить",
+        "definition": "Means to move at a regular pace by lifting and setting down each foot in turn, never having both feet off the ground at once.",
         "examples": [],
         "type": "verb",
         "verbForms": {
@@ -7063,6 +7293,21 @@
             "third": "óku",
             "fourth": "ók",
             "fifth": "oeka"
+        }
+    },
+    {
+        "oldNorseWord": "brenna",
+        "englishTranslation": "to burn, to ignite",
+        "russianTranslation": "жечь, сжигать",
+        "type": "verb",
+        "definition": "Transitive weak verb: to burn something or set something on fire.",
+        "examples": [],
+        "verbForms": {
+            "first": "brenna",
+            "second": "brenni",
+            "third": "brenndu",
+            "fourth": "brennda",
+            "fifth": "brennda"
         }
     },
     {
@@ -7662,10 +7907,10 @@
     },
     {
         "oldNorseWord": "bera",
-        "englishTranslation": "to carry, bear; she-bear",
-        "russianTranslation": "носить, нести; медведица",
+        "englishTranslation": "to carry, bear",
+        "russianTranslation": "носить, нести",
         "type": "verb",
-        "definition": "To carry or bear something; as a noun, a female bear (she-bear).",
+        "definition": "To transport or move something by holding it.",
         "examples": [],
         "verbForms": {
             "first": "bera",
@@ -7841,6 +8086,22 @@
         }
     },
     {
+        "oldNorseWord": "kunna",
+        "englishTranslation": "to know, to be able",
+        "russianTranslation": "знать, уметь, мочь",
+        "type": "verb",
+        "definition": "To know, understand, or have the ability to do something.",
+        "examples": [],
+        "verbForms": {
+            "infinitive": "kunna",
+            "first": "kunnu",
+            "second": "kann",
+            "third": "kunnu",
+            "fourth": "kunna",
+            "fifth": "kynna"
+        }
+    },
+    {
         "oldNorseWord": "láta",
         "englishTranslation": "to let, make",
         "russianTranslation": "позволять, велеть",
@@ -7868,6 +8129,22 @@
             "third": "lægðu",
             "fourth": "lægða",
             "fifth": "lægða"
+        }
+    },
+    {
+        "oldNorseWord": "mega",
+        "englishTranslation": "to be able, may, can",
+        "russianTranslation": "мочь, быть в состоянии",
+        "type": "verb",
+        "definition": "To be able, can, or may; to have the power or permission to do something.",
+        "examples": [],
+        "verbForms": {
+            "infinitive": "mega",
+            "first": "megu",
+            "second": "má",
+            "third": "máttu",
+            "fourth": "mátta",
+            "fifth": "mætta"
         }
     },
     {
@@ -7943,6 +8220,22 @@
             "third": "sönnuðu",
             "fourth": "sannaða",
             "fifth": "sannaða"
+        }
+    },
+    {
+        "oldNorseWord": "unna",
+        "englishTranslation": "to love, to grant, to allow",
+        "russianTranslation": "любить; даровать, позволять",
+        "type": "verb",
+        "definition": "To love or bear good will toward; to grant or allow.",
+        "examples": [],
+        "verbForms": {
+            "infinitive": "unna",
+            "first": "unnu",
+            "second": "ann",
+            "third": "unnu",
+            "fourth": "unna",
+            "fifth": "ynna"
         }
     },
     {
@@ -8257,6 +8550,15 @@
         "englishTranslation": "golden, gilded",
         "russianTranslation": "золотой, позолоченный",
         "definition": "Golden, gilded",
+        "examples": [],
+        "type": "adjective"
+    },
+    {
+        "oldNorseWord": "heiðr",
+        "base": "heið",
+        "englishTranslation": "clear, bright",
+        "russianTranslation": "чистый, ясный",
+        "definition": "Clear, bright",
         "examples": [],
         "type": "adjective"
     },
@@ -9101,7 +9403,7 @@
     {
         "oldNorseWord": "áttr",
         "englishTranslation": "owned, possessed",
-        "russianTranslation": "бывший во владении, принадлежавший",
+        "russianTranslation": "имевшийся, бывший во владении",
         "type": "participle",
         "definition": "Having been owned or possessed.",
         "examples": []
@@ -9261,10 +9563,10 @@
     },
     {
         "oldNorseWord": "viljaðr",
-        "englishTranslation": "wished, disposed, inclined",
-        "russianTranslation": "желанный; расположенный, настроенный",
+        "englishTranslation": "disposed, inclined",
+        "russianTranslation": "расположенный, настроенный",
         "type": "participle",
-        "definition": "Having been wished; disposed or inclined in a certain way.",
+        "definition": "Disposed or inclined in a particular way (from vilja).",
         "examples": []
     },
     {
@@ -9349,10 +9651,10 @@
     },
     {
         "oldNorseWord": "búinn",
-        "englishTranslation": "prepared, ready, equipped, dwelt",
+        "englishTranslation": "prepared, ready, equipped",
         "russianTranslation": "подготовленный, готовый, снаряжённый",
         "type": "participle",
-        "definition": "Having been prepared, equipped, or made ready; having dwelt.",
+        "definition": "Having been prepared, equipped, or made ready.",
         "examples": []
     },
     {
@@ -9397,10 +9699,10 @@
     },
     {
         "oldNorseWord": "boðinn",
-        "englishTranslation": "offered, commanded, invited",
+        "englishTranslation": "offered, commanded",
         "russianTranslation": "предложенный, приказанный",
         "type": "participle",
-        "definition": "Having been presented for acceptance or rejection; having been commanded or directed.",
+        "definition": "Having been offered, presented, or commanded.",
         "examples": []
     },
     {
@@ -9441,14 +9743,6 @@
         "russianTranslation": "приведённый, сопровождённый",
         "type": "participle",
         "definition": "Having been led, escorted, or guided.",
-        "examples": []
-    },
-    {
-        "oldNorseWord": "munaðr",
-        "englishTranslation": "remembered, recalled",
-        "russianTranslation": "запомненный, вспомненный",
-        "type": "participle",
-        "definition": "Having been remembered or called to mind.",
         "examples": []
     },
     {
@@ -9557,10 +9851,10 @@
     },
     {
         "oldNorseWord": "trúaðr",
-        "englishTranslation": "believed, trusted, faithful",
-        "russianTranslation": "доверенный, верный",
+        "englishTranslation": "believing, faithful",
+        "russianTranslation": "верующий, верный",
         "type": "participle",
-        "definition": "Having been believed or trusted; faithful.",
+        "definition": "Having faith or belief; believing, faithful.",
         "examples": []
     },
     {
@@ -9582,7 +9876,7 @@
     {
         "oldNorseWord": "nefndr",
         "englishTranslation": "named, mentioned, appointed",
-        "russianTranslation": "названный, упомянутый",
+        "russianTranslation": "названный, упомянутый, назначенный",
         "type": "participle",
         "definition": "Having been named, mentioned, or appointed.",
         "examples": []
@@ -9606,7 +9900,7 @@
     {
         "oldNorseWord": "vitaðr",
         "englishTranslation": "known, ascertained, appointed",
-        "russianTranslation": "известный, определённый",
+        "russianTranslation": "известный, определённый, назначенный",
         "type": "participle",
         "definition": "Having been known, ascertained, or appointed.",
         "examples": []
@@ -9629,7 +9923,7 @@
     },
     {
         "oldNorseWord": "þakkaðr",
-        "englishTranslation": "thanked, appreciated",
+        "englishTranslation": "thanked",
         "russianTranslation": "отблагодарённый",
         "type": "participle",
         "definition": "Having been thanked or appreciated.",
@@ -9646,7 +9940,7 @@
     {
         "oldNorseWord": "fylgðr",
         "englishTranslation": "accompanied, followed",
-        "russianTranslation": "сопровождённый, проследовавший",
+        "russianTranslation": "сопровождённый, сопровождавшийся",
         "type": "participle",
         "definition": "Having been accompanied or followed.",
         "examples": []
@@ -9694,9 +9988,9 @@
     {
         "oldNorseWord": "stýrðr",
         "englishTranslation": "steered, directed",
-        "russianTranslation": "управляемый, направляемый",
+        "russianTranslation": "управленный, направленный",
         "type": "participle",
-        "definition": "Having been guided or controlled in movement or course; having been managed or governed.",
+        "definition": "Having been steered, directed, or governed.",
         "examples": []
     },
     {
@@ -9789,10 +10083,10 @@
     },
     {
         "oldNorseWord": "beðinn",
-        "englishTranslation": "asked, invited, waited (for)",
-        "russianTranslation": "приглашенный, запрошенный; прождавший",
+        "englishTranslation": "asked, invited, requested",
+        "russianTranslation": "приглашённый, попрошенный, запрошенный",
         "type": "participle",
-        "definition": "Having been asked, requested, or invited; having waited for.",
+        "definition": "Having been asked, requested, or invited.",
         "examples": []
     },
     {
@@ -9813,10 +10107,10 @@
     },
     {
         "oldNorseWord": "horfðr",
-        "englishTranslation": "turned, faced; watched, observed",
-        "russianTranslation": "обращённый, повёрнутый, наблюдавшийся",
+        "englishTranslation": "turned, faced",
+        "russianTranslation": "обращённый, повёрнутый",
         "type": "participle",
-        "definition": "Having been turned, faced, or observed.",
+        "definition": "Having been turned or faced toward a direction.",
         "examples": []
     },
     {

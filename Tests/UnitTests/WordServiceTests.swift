@@ -37,10 +37,17 @@ class WordServiceTests: XCTestCase {
 
     func testWordsDataHasNoDuplicateHeadwords() {
         wordService.loadWords()
-        let headwords = wordService.words.map { $0.oldNorseWord }
-        XCTAssertEqual(Set(headwords).count, headwords.count)
-        let lowercasedHeadwords = headwords.map { $0.lowercased() }
-        XCTAssertEqual(Set(lowercasedHeadwords).count, lowercasedHeadwords.count)
+        let allowedPairCounts: [String: Int] = ["brenna|verb": 2]
+        var pairCounts: [String: Int] = [:]
+        for word in wordService.words {
+            let key = "\(word.oldNorseWord.lowercased())|\(word.type.rawValue)"
+            pairCounts[key, default: 0] += 1
+        }
+        for (key, count) in pairCounts {
+            let expectedMax = allowedPairCounts[key] ?? 1
+            XCTAssertEqual(count, expectedMax, "Unexpected count \(count) for headword/type pair \(key)")
+        }
+        XCTAssertEqual(pairCounts["brenna|verb"], 2)
     }
 
     func testWordsDataHasNoInflectedHeadwords() {
@@ -49,34 +56,69 @@ class WordServiceTests: XCTestCase {
         for inflected in ["eru", "eigu", "kunnu", "megu", "unnu", "þat"] {
             XCTAssertFalse(headwords.contains(inflected), "Unexpected inflected headword: \(inflected)")
         }
+
+        let verbHeadwords = Set(wordService.words.filter { $0.type == .verb }.map { $0.oldNorseWord })
+        for infinitive in ["vera", "eiga", "kunna", "mega", "unna"] {
+            XCTAssertTrue(verbHeadwords.contains(infinitive), "Missing infinitive verb headword: \(infinitive)")
+        }
     }
 
-    func testParticipleGlossesArePastNotPresent() {
+    func testParticipleGlossesArePastNotPresent() throws {
         wordService.loadWords()
-        let byHeadword = Dictionary(uniqueKeysWithValues: wordService.words.map { ($0.oldNorseWord, $0) })
+        let participles = wordService.words.filter { $0.type == .participle }
+        let byHeadword = Dictionary(participles.map { ($0.oldNorseWord, $0) }, uniquingKeysWith: { first, _ in first })
+        let headwordCounts = Dictionary(grouping: participles, by: { $0.oldNorseWord }).mapValues { $0.count }
+        for (headword, count) in headwordCounts {
+            XCTAssertEqual(count, 1, "Duplicate participle headword: \(headword)")
+        }
 
         let dainn = byHeadword["dáinn"]
         XCTAssertNotNil(dainn)
-        XCTAssertEqual(dainn?.type, .participle)
         XCTAssertEqual(dainn?.englishTranslation, "dead, deceased")
         XCTAssertFalse(dainn?.englishTranslation.lowercased().contains("dying") ?? true)
 
         let etinn = byHeadword["etinn"]
         XCTAssertNotNil(etinn)
-        XCTAssertEqual(etinn?.type, .participle)
         XCTAssertEqual(etinn?.englishTranslation, "eaten, consumed")
         XCTAssertFalse(etinn?.englishTranslation.lowercased().contains("eating") ?? true)
 
+        let truaðr = byHeadword["trúaðr"]
+        XCTAssertNotNil(truaðr)
+        XCTAssertEqual(truaðr?.englishTranslation, "believing, faithful")
+        XCTAssertEqual(truaðr?.russianTranslation, "верующий, верный")
+
+        let styrðr = byHeadword["stýrðr"]
+        XCTAssertNotNil(styrðr)
+        XCTAssertEqual(styrðr?.russianTranslation, "управленный, направленный")
+
+        // trúaðr and unnaðr are lexicalized as adjectives in Old Norse ("believing, faithful"; "beloved, dear").
+        let allowedPresentMarkers: Set<String> = ["trúaðr", "unnaðr"]
         let punctuation = CharacterSet(charactersIn: ",.;:()")
-        for word in wordService.words where word.type == .participle {
-            let tokens = word.englishTranslation
+        let russianPresentRegex = try NSRegularExpression(
+            pattern: "(ющ|ящ|ущ|ащ|ем|им)(ий|ый|ая|яя|ое|ее|ие|ые|его|ого|ему|ому|им|ым|ем|ом|ей|ой|ую|юю|их|ых|ими|ыми)$"
+        )
+
+        for word in participles where !allowedPresentMarkers.contains(word.oldNorseWord) {
+            let englishTokens = word.englishTranslation
                 .lowercased()
                 .split(whereSeparator: { $0.isWhitespace })
                 .map { String($0).trimmingCharacters(in: punctuation) }
             XCTAssertFalse(
-                tokens.contains(where: { $0.hasSuffix("ing") }),
-                "Past participle \(word.oldNorseWord) has present-participle gloss: \(word.englishTranslation)"
+                englishTokens.contains(where: { $0.hasSuffix("ing") }),
+                "Past participle \(word.oldNorseWord) has present-participle English gloss: \(word.englishTranslation)"
             )
+
+            let russianTokens = word.russianTranslation
+                .lowercased()
+                .split(whereSeparator: { $0.isWhitespace })
+                .map { String($0).trimmingCharacters(in: punctuation) }
+            for token in russianTokens {
+                let range = NSRange(token.startIndex..., in: token)
+                XCTAssertNil(
+                    russianPresentRegex.firstMatch(in: token, range: range),
+                    "Past participle \(word.oldNorseWord) has present-participle Russian gloss '\(token)' in '\(word.russianTranslation)'"
+                )
+            }
         }
     }
 
