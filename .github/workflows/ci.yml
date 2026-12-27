@@ -4,7 +4,7 @@ on:
   pull_request:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, photos]
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -67,6 +67,13 @@ jobs:
             exit 1
           fi
 
+      - name: Check no prepared photos are committed
+        run: |
+          if git ls-files | grep -E '(^|/)(Resources/Photos/|photos\.json$)|\.(avif|webp)$'; then
+            echo "::error::Prepared photo files must never be committed." >&2
+            exit 1
+          fi
+
       - name: Check no metre checker or name builder references exist
         run: |
           if git grep -inE '\bmetre\b|\bmeter checker\b|\bname builder\b' -- Shared Platforms Tests store; then
@@ -89,6 +96,17 @@ jobs:
 
       - name: Generate word index from signed packs
         run: ./scripts/build-word-index.sh
+
+      - name: Cache prepared inscription photos
+        id: photos-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: Resources/Photos
+          key: ${{ runner.os }}-ond-photos-f17178bcc482ec94d5266db437047c912d35502119930051b8e55eeacc092e9e-46dd3dbed68c75537fba3384e24e0280f8421d64-${{ hashFiles('scripts/fetch-photos.sh') }}
+
+      - name: Fetch and prepare inscription photos
+        if: steps.photos-cache.outputs.cache-hit != 'true'
+        run: ./scripts/fetch-photos.sh
 
       - name: Build and run unit tests on iPhone Simulator
         run: |
@@ -134,6 +152,17 @@ jobs:
       - name: Generate word index from signed packs
         run: ./scripts/build-word-index.sh
 
+      - name: Cache prepared inscription photos
+        id: photos-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: Resources/Photos
+          key: ${{ runner.os }}-ond-photos-f17178bcc482ec94d5266db437047c912d35502119930051b8e55eeacc092e9e-46dd3dbed68c75537fba3384e24e0280f8421d64-${{ hashFiles('scripts/fetch-photos.sh') }}
+
+      - name: Fetch and prepare inscription photos
+        if: steps.photos-cache.outputs.cache-hit != 'true'
+        run: ./scripts/fetch-photos.sh
+
       - name: Build and run unit tests on macOS
         run: |
           xcodebuild test \
@@ -144,14 +173,19 @@ jobs:
 
       - name: Build universal macOS app (arm64 and x86_64)
         run: |
+          DERIVED="$(mktemp -d)"
           xcodebuild build \
             -project OldNorseDictionary.xcodeproj \
             -scheme OldNorseDictionaryMac \
             -configuration Release \
             -destination "generic/platform=macOS" \
+            -derivedDataPath "${DERIVED}" \
             ARCHS="arm64 x86_64" \
             ONLY_ACTIVE_ARCH=NO \
             CODE_SIGNING_ALLOWED=NO
+          APP="${DERIVED}/Build/Products/Release/Old Norse Dictionary.app"
+          test -f "${APP}/Contents/Resources/Photos/photos.json"
+          rm -rf "${DERIVED}"
 
       - name: Verify macOS sandbox entitlements
         run: |
@@ -201,8 +235,16 @@ jobs:
 
       - name: Build generic watchOS device target
         run: |
+          DERIVED="$(mktemp -d)"
           xcodebuild build \
             -project OldNorseDictionary.xcodeproj \
             -scheme OldNorseDictionaryWatch \
             -destination "generic/platform=watchOS" \
+            -derivedDataPath "${DERIVED}" \
             CODE_SIGNING_ALLOWED=NO
+          WATCH_APP="$(find "${DERIVED}/Build/Products" -maxdepth 2 -name '*.app' | head -n 1)"
+          if [[ -n "${WATCH_APP}" && -e "${WATCH_APP}/Photos" ]]; then
+            echo "::error::Watch app must not contain inscription photos." >&2
+            exit 1
+          fi
+          rm -rf "${DERIVED}"
