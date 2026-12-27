@@ -10,12 +10,14 @@ REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 OUT_DIR="${WURDA_PACKS_DIR:-${REPO_ROOT}/Resources/Packs}"
 
 mkdir -p "${OUT_DIR}"
+EXPECTED_FILES=()
 
 download_and_verify() {
   local url="$1"
   local file="$2"
   local expected_sha="$3"
   local dest="${OUT_DIR}/${file}"
+  EXPECTED_FILES+=("${file}")
 
   if [[ -f "${dest}" ]]; then
     local existing_sha
@@ -65,5 +67,22 @@ download_pack "andskur/wurda-inscriptions" "medieval-2026.12.25-4" \
 download_pack "andskur/wurda-inscriptions" "gotland-medieval-2026.12.25-4" \
   "wurda-inscriptions-gotland-medieval-2026.12.25-4.wpk" "e0b69a7427c958a843d6b952f1bdf53c0ab7853249c29901e5ed9a28e558cced" \
   "wurda-inscriptions-gotland-medieval-2026.12.25-4.wpk.minisig" "83e078efc43bb4b9dd3d604d072f28609111c93e104f3af07edf214f2a5ae8fc"
+
+# Remove stale packs or signatures not in the pinned list
+for f in "${OUT_DIR}"/*.wpk "${OUT_DIR}"/*.wpk.minisig; do
+  [[ -e "${f}" ]] || continue
+  base="$(basename "${f}")"
+  keep=0
+  for expected in "${EXPECTED_FILES[@]}"; do
+    if [[ "${base}" == "${expected}" ]]; then
+      keep=1
+      break
+    fi
+  done
+  if [[ "${keep}" -eq 0 ]]; then
+    echo "removing stale file: ${base}"
+    rm -f "${f}"
+  fi
+done
 
 echo "Verified packs ready in ${OUT_DIR}"

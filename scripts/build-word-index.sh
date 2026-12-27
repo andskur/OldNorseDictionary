@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Builds Resources/Packs/word-index.json from the signed Old Norse lexicon and
-# inscription packs using WordIndexGenerator from wurda-dictionary-ui (pinned to 0.3.0).
+# inscription packs using WordIndexGenerator from wurda-dictionary-ui (pinned to 1.0.0).
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
