@@ -7,7 +7,7 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 PACKS_DIR="${WURDA_PACKS_DIR:-${REPO_ROOT}/Resources/Packs}"
-TOOL_REV="46dd3dbed68c75537fba3384e24e0280f8421d64"
+TOOL_REV="17bde03373af3d899d54ee397f27f6d34137b9d3"
 TOOL_DIR="${WURDA_UI_PACKAGE_DIR:-${REPO_ROOT}/.build/wurda-dictionary-ui-${TOOL_REV:0:12}}"
 
 if [[ ! -d "${PACKS_DIR}" ]]; then

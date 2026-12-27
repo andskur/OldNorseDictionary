@@ -164,15 +164,26 @@ final class OldNorseDataTests: XCTestCase {
 
         if case .linkOnly(let og136) = await store.content(for: "og-136") {
             XCTAssertEqual(og136.label, "Swedish National Heritage Board")
+            XCTAssertEqual(og136.reason, .noOpenPhoto)
+            let notice = String(InscriptionPhotoCaptionBuilder.linkNotice(for: og136).characters)
+            XCTAssertTrue(notice.contains("We have no openly licensed photo of this find."))
+            XCTAssertTrue(notice.contains("See its pictures at Swedish National Heritage Board"))
         } else {
             XCTFail("Expected linkOnly for og-136")
         }
 
-        if case .linkOnly(let u933) = await store.content(for: "u-933") {
-            XCTAssertEqual(u933.label, "Wikimedia Commons")
-            XCTAssertEqual(u933.url.host, "commons.wikimedia.org")
-        } else {
-            XCTFail("Expected Wikimedia linkOnly for u-933")
+        for id in ["ol-7", "u-933", "u-938", "u-939", "u-940"] {
+            if case .linkOnly(let link) = await store.content(for: id) {
+                XCTAssertEqual(link.reason, .notBundled, "Expected .notBundled for \(id)")
+                XCTAssertEqual(link.label, "Wikimedia Commons", "Expected Wikimedia Commons for \(id)")
+                XCTAssertEqual(link.url.host, "commons.wikimedia.org", "Expected commons host for \(id)")
+                let notice = String(InscriptionPhotoCaptionBuilder.linkNotice(for: link).characters)
+                XCTAssertTrue(notice.contains("The photo of this find is not in the app."), "Unexpected notice for \(id): \(notice)")
+                XCTAssertTrue(notice.contains("See its pictures at Wikimedia Commons"), "Unexpected notice for \(id): \(notice)")
+                XCTAssertFalse(notice.contains("We have no openly licensed photo of this find."), "Unexpected notice for \(id): \(notice)")
+            } else {
+                XCTFail("Expected Wikimedia linkOnly for \(id)")
+            }
         }
 
         let gotlandContent = await store.content(for: "g-1")
