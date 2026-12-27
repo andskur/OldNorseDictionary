@@ -1,18 +1,27 @@
 # Privacy Policy
-Andrei Skurlatov (Andskur) built the OldNorse Dictionary app as a Freemium app. This SERVICE is provided by Andrei Skurlatov (Andskur) at no cost and is intended for use as is.
 
-This page is used to inform visitors regarding my policies regarding the collection, use, and disclosure of Personal Information if anyone decides to use my Service.
+Andrei Skurlatov (Andskur) built the Old Norse Dictionary app as a free, offline app. This service is provided at no cost and is intended for use as is.
 
-## Information Collection and Use:
+## Information Collection and Use
 
-We do not collect any personal data or user information through the **OldNorse Dictionary** mobile application. We do not track or store any data related to individual users.
+Old Norse Dictionary does not collect, transmit, store on remote servers, or share any personal data or usage information. There are no accounts, no analytics, no advertising, and no tracking.
 
-## Third-Party Services:
+The app works completely offline. Dictionary packs and runic inscriptions are bundled inside the app.
 
-The **OldNorse Dictionary** mobile application does not use any third-party services or integrate with any external platforms.
+## Data Stored on Your Device
 
-## Children's Privacy:
+- Saved words and draft inscriptions are stored locally on your device.
+- On iPhone and Apple Watch, saved words sync directly between your paired devices using Apple WatchConnectivity.
+- On Mac, saved words and drafts stay inside the app container on your Mac. You can export or import them yourself as a local file.
 
-The **OldNorse Dictionary** mobile application is not intended for use by children under the age of 4. 
-If you are a parent or guardian and believe that your child has provided us with personal information, please contact us at a.skurlatov@gmail.com. 
-If we become aware that we have collected personal information from a child under age 13 without parental consent, we will take steps to remove that information.
+## Third-Party Services
+
+Old Norse Dictionary does not integrate with any third-party analytics, crash-reporting, advertising, or cloud services. External web links (such as licence texts or source pages) open only when you tap them.
+
+## Children's Privacy
+
+Old Norse Dictionary collects no data from anyone, including children under 13. If you have questions, contact a.skurlatov@gmail.com.
+
+## Changes to This Policy
+
+This policy may be updated when the app changes. The current version is kept at `PrivacyPolicy.md` in the project repository.

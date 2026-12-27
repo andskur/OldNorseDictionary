@@ -1,21 +1,16 @@
-# macOS
+# Xcode and SwiftPM
 .DS_Store
-
-# Xcode
-build/
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
 DerivedData/
-*.xcworkspace/
+.build/
+build/
+*.xcarchive
 
-# Swift Package Manager
-/*.swiftpm/
-/Packages/
-/.build/
-
-# Generated files
-/Sources/*/Generated/
-
-# Other
-/.env
-/.vscode
-
-/Products/
+# Downloaded and generated data packs (fetched by scripts/fetch-packs.sh)
+Resources/Packs/*.wpk
+Resources/Packs/*.wpk.minisig
+Resources/Packs/word-index.json
+Resources/Packs/*.tmp*

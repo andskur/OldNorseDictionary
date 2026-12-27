@@ -1,0 +1,14 @@
+Version 3.0.0 is a completely new Old Norse Dictionary built from scratch on the open-source Wurda engine.
+
+What is new:
+- 30,737 Old Norse headwords (Wiktionary and Zoëga 1910) and 1,512 Old Gutnish words
+- New Inscriptions tab with 6,164 Viking Age, medieval, and Gotland runic inscriptions
+- Younger Futhark (long-branch, short-twig, staveless) and medieval runes with a rune keyboard
+- Full paradigm tables with and without the definite article
+- Saved words and offline Watch sync
+- English-only interface in this release; Russian is not included for now
+
+System requirements:
+- iPhone and iPad: iOS 17 or later
+- Mac: macOS 14 or later (Apple silicon and Intel)
+- Apple Watch: watchOS 27 or later

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1430"
+   LastUpgradeVersion = "2700"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "A14FC4282A6185A7009D91EC"
+               BlueprintIdentifier = "AB0000000000000000000001"
                BuildableName = "OldNorseDictionary.app"
                BlueprintName = "OldNorseDictionary"
                ReferencedContainer = "container:OldNorseDictionary.xcodeproj">
@@ -27,32 +27,14 @@
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
-      <TestPlans>
-         <TestPlanReference
-            reference = "container:Tests/UnitTests/OldNorseDictionaryUnitTests.xctestplan"
-            default = "YES">
-         </TestPlanReference>
-      </TestPlans>
       <Testables>
          <TestableReference
-            skipped = "NO"
-            parallelizable = "YES">
+            skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "A1F2B8922A768F54003EBF17"
+               BlueprintIdentifier = "AB0000000000000000000002"
                BuildableName = "OldNorseDictionaryTests.xctest"
                BlueprintName = "OldNorseDictionaryTests"
-               ReferencedContainer = "container:OldNorseDictionary.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-         <TestableReference
-            skipped = "YES"
-            parallelizable = "YES">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "A14FC4432A6185A8009D91EC"
-               BuildableName = "OldNorseDictionaryUITests.xctest"
-               BlueprintName = "OldNorseDictionaryUITests"
                ReferencedContainer = "container:OldNorseDictionary.xcodeproj">
             </BuildableReference>
          </TestableReference>
@@ -72,35 +54,11 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A14FC4282A6185A7009D91EC"
+            BlueprintIdentifier = "AB0000000000000000000001"
             BuildableName = "OldNorseDictionary.app"
             BlueprintName = "OldNorseDictionary"
             ReferencedContainer = "container:OldNorseDictionary.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
-   <ProfileAction
-      buildConfiguration = "Release"
-      shouldUseLaunchSchemeArgsEnv = "YES"
-      savedToolIdentifier = ""
-      useCustomWorkingDirectory = "NO"
-      debugDocumentVersioning = "YES">
-      <BuildableProductRunnable
-         runnableDebuggingMode = "0">
-         <BuildableReference
-            BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A14FC4282A6185A7009D91EC"
-            BuildableName = "OldNorseDictionary.app"
-            BlueprintName = "OldNorseDictionary"
-            ReferencedContainer = "container:OldNorseDictionary.xcodeproj">
-         </BuildableReference>
-      </BuildableProductRunnable>
-   </ProfileAction>
-   <AnalyzeAction
-      buildConfiguration = "Debug">
-   </AnalyzeAction>
-   <ArchiveAction
-      buildConfiguration = "Release"
-      revealArchiveInOrganizer = "YES">
-   </ArchiveAction>
 </Scheme>
