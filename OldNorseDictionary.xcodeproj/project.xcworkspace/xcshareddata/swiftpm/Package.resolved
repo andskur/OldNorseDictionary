@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/andskur/wurda-dictionary-ui.git",
       "state" : {
-        "revision" : "89de6e2f17a84f3b6395182dfc23b9c543c96f0e",
-        "version" : "1.0.0"
+        "revision" : "338c86b65c594c43eabc0c924a17e2f997174612",
+        "version" : "1.0.1"
       }
     },
     {
