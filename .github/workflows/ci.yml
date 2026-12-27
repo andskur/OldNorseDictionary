@@ -35,7 +35,7 @@ jobs:
       - name: Check for personal names
         run: |
           name_pattern='\bAndre''w\b|\bAndre''y\b|\bSkurlato''v\b'
-          if git grep -nIE "$name_pattern" -- . ':!LICENSE' ':!PrivacyPolicy.md' ':!Shared/Config/OldNorseConfig.swift'; then
+          if git grep -nIE "$name_pattern" -- . ':!LICENSE' ':!PrivacyPolicy.md' ':!Shared/Config/OldNorseConfig.swift' ':!Shared/Resources/Fonts/BabelStoneRunicStaveless-OFL.txt'; then
             echo "::error::Tracked files contain personal names outside exempt files." >&2
             exit 1
           fi
@@ -191,20 +191,13 @@ jobs:
                   if d.get("isAvailable"):
                       print(d["udid"])
                       sys.exit(0)
-          ' || true)
-          if [[ -n "${watch_id}" ]]; then
-            xcodebuild test \
-              -project OldNorseDictionary.xcodeproj \
-              -scheme OldNorseDictionaryWatch \
-              -destination "platform=watchOS Simulator,id=${watch_id}" \
-              CODE_SIGNING_ALLOWED=NO
-          else
-            xcodebuild build-for-testing \
-              -project OldNorseDictionary.xcodeproj \
-              -scheme OldNorseDictionaryWatch \
-              -destination "generic/platform=watchOS Simulator" \
-              CODE_SIGNING_ALLOWED=NO
-          fi
+          sys.exit(1)
+          ')
+          xcodebuild test \
+            -project OldNorseDictionary.xcodeproj \
+            -scheme OldNorseDictionaryWatch \
+            -destination "platform=watchOS Simulator,id=${watch_id}" \
+            CODE_SIGNING_ALLOWED=NO
 
       - name: Build generic watchOS device target
         run: |
