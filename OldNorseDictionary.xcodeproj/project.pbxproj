@@ -7,79 +7,114 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A11F08832B2A5E0900752BD2 /* DynamicTableVerbs.swift in Sources */ = {isa = PBXBuildFile; fileRef = A11F08822B2A5E0900752BD2 /* DynamicTableVerbs.swift */; };
-		A13F2D562B323072003B1692 /* Tense.swift in Sources */ = {isa = PBXBuildFile; fileRef = A13F2D552B323072003B1692 /* Tense.swift */; };
-		A13F2D572B323072003B1692 /* Tense.swift in Sources */ = {isa = PBXBuildFile; fileRef = A13F2D552B323072003B1692 /* Tense.swift */; };
-		A14FC42D2A6185A7009D91EC /* OldNorseDictionaryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A14FC42C2A6185A7009D91EC /* OldNorseDictionaryApp.swift */; };
-		A14FC4312A6185A7009D91EC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A14FC4302A6185A7009D91EC /* Assets.xcassets */; };
-		A14FC4582A619670009D91EC /* WordsData.json in Resources */ = {isa = PBXBuildFile; fileRef = A14FC4572A619670009D91EC /* WordsData.json */; };
-		A15829432A66BEF700BD97D4 /* Word.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829422A66BEF700BD97D4 /* Word.swift */; };
-		A15829452A66BF9D00BD97D4 /* Conjugation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829442A66BF9D00BD97D4 /* Conjugation.swift */; };
-		A158294D2A66DDCB00BD97D4 /* WordDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A158294C2A66DDCB00BD97D4 /* WordDetailView.swift */; };
-		A158294F2A66DE0500BD97D4 /* WordSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A158294E2A66DE0500BD97D4 /* WordSearchView.swift */; };
-		A15829512A66DE4600BD97D4 /* WordSearchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829502A66DE4600BD97D4 /* WordSearchController.swift */; };
-		A15829532A67DBCB00BD97D4 /* Case.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829522A67DBCB00BD97D4 /* Case.swift */; };
-		A15829572A67DE7300BD97D4 /* Person.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829562A67DE7300BD97D4 /* Person.swift */; };
-		A15829592A68249100BD97D4 /* Number.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829582A68249100BD97D4 /* Number.swift */; };
-		A15ECE882B5C58DE003BFDFF /* Mood.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15ECE872B5C58DE003BFDFF /* Mood.swift */; };
-		A15ECE892B5C58DE003BFDFF /* Mood.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15ECE872B5C58DE003BFDFF /* Mood.swift */; };
-		A15ECE8B2B5C6657003BFDFF /* Formation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15ECE8A2B5C6657003BFDFF /* Formation.swift */; };
-		A15ECE8C2B5C6657003BFDFF /* Formation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15ECE8A2B5C6657003BFDFF /* Formation.swift */; };
-		A1C92F8D2ABCBEEB0015F5C0 /* DynamicTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C92F8C2ABCBEEB0015F5C0 /* DynamicTable.swift */; };
-		A1EED5F52AB4B04D00FDD617 /* Gender.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1EED5F42AB4B04D00FDD617 /* Gender.swift */; };
-		A1EED5F62AB4B04D00FDD617 /* Gender.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1EED5F42AB4B04D00FDD617 /* Gender.swift */; };
-		A1F2B8532A76696F003EBF17 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = A1F2B8502A76696F003EBF17 /* README.md */; };
-		A1F2B8542A76696F003EBF17 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = A1F2B8512A76696F003EBF17 /* LICENSE */; };
-		A1F2B8552A76696F003EBF17 /* PrivacyPolicy.md in Resources */ = {isa = PBXBuildFile; fileRef = A1F2B8522A76696F003EBF17 /* PrivacyPolicy.md */; };
-		A1F2B8582A767231003EBF17 /* WordService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F2B8572A767231003EBF17 /* WordService.swift */; };
-		A1F2B8592A7672B4003EBF17 /* WordService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F2B8572A767231003EBF17 /* WordService.swift */; };
-		A1F2B89C2A768FB3003EBF17 /* WordServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F2B8892A768CAC003EBF17 /* WordServiceTests.swift */; };
-		A1F2B89D2A768FB6003EBF17 /* WordSearchControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F2B88B2A768D04003EBF17 /* WordSearchControllerTests.swift */; };
-		A1F6CDAE2A75A743006F020E /* OldNorseDictionaryWatchOsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F6CDAD2A75A743006F020E /* OldNorseDictionaryWatchOsApp.swift */; };
-		A1F6CDB02A75A743006F020E /* WordListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1F6CDAF2A75A743006F020E /* WordListView.swift */; };
-		A1F6CDB22A75A744006F020E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1F6CDB12A75A744006F020E /* Assets.xcassets */; };
-		A1F6CDCE2A75A744006F020E /* OldNorseDictionaryWatchOs Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = A1F6CDAB2A75A743006F020E /* OldNorseDictionaryWatchOs Watch App.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		A1F6CDDA2A75A970006F020E /* WordSearchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829502A66DE4600BD97D4 /* WordSearchController.swift */; };
-		A1F6CDDB2A75AB16006F020E /* Word.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829422A66BEF700BD97D4 /* Word.swift */; };
-		A1F6CDDC2A75AB18006F020E /* Conjugation.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829442A66BF9D00BD97D4 /* Conjugation.swift */; };
-		A1F6CDDD2A75AB1A006F020E /* Case.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829522A67DBCB00BD97D4 /* Case.swift */; };
-		A1F6CDDE2A75AB1C006F020E /* Person.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829562A67DE7300BD97D4 /* Person.swift */; };
-		A1F6CDDF2A75AB1F006F020E /* Number.swift in Sources */ = {isa = PBXBuildFile; fileRef = A15829582A68249100BD97D4 /* Number.swift */; };
-		A1F6CDE12A75AC3B006F020E /* WordsData.json in Resources */ = {isa = PBXBuildFile; fileRef = A14FC4572A619670009D91EC /* WordsData.json */; };
+		/* Shared sources - iOS */
+		11000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 21000000000000000000000C /* PrivacyInfo.xcprivacy */; };
+
+		/* Shared sources - macOS */
+		12000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 21000000000000000000000C /* PrivacyInfo.xcprivacy */; };
+
+		/* Shared sources - watchOS */
+		13000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 21000000000000000000000C /* PrivacyInfo.xcprivacy */; };
+
+		/* iOS-specific files */
+		140000000000000000000001 /* OldNorseDictionaryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220000000000000000000001 /* OldNorseDictionaryApp.swift */; };
+		140000000000000000000016 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 220000000000000000000016 /* Assets.xcassets */; };
+		140000000000000000000017 /* OldNorseDictionaryWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = AC0000000000000000000005 /* OldNorseDictionaryWatch.app */; platformFilter = ios; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+
+		/* macOS-specific files */
+		150000000000000000000001 /* OldNorseDictionaryMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230000000000000000000001 /* OldNorseDictionaryMacApp.swift */; };
+		150000000000000000000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 230000000000000000000002 /* Assets.xcassets */; };
+
+		/* watchOS-specific files */
+		160000000000000000000001 /* OldNorseDictionaryWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 240000000000000000000001 /* OldNorseDictionaryWatchApp.swift */; };
+		160000000000000000000002 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 240000000000000000000002 /* Assets.xcassets */; };
+
+		/* Shared test files - iOS */
+
+		/* Shared test files - macOS */
+
+		/* Shared test files - watchOS */
+
+		/* iOS-only test files */
+
+		/* Frameworks - iOS */
+		AF0000000000000000000015 /* Wurda in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000000B /* Wurda */; };
+		AF0000000000000000000016 /* WurdaDesign in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000000C /* WurdaDesign */; };
+		AF0000000000000000000017 /* WurdaDesignUI in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000000D /* WurdaDesignUI */; };
+
+		/* Frameworks - macOS */
+		AF0000000000000000000025 /* Wurda in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000002B /* Wurda */; };
+		AF0000000000000000000026 /* WurdaDesign in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000002C /* WurdaDesign */; };
+		AF0000000000000000000027 /* WurdaDesignUI in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000002D /* WurdaDesignUI */; };
+
+		/* Frameworks - watchOS */
+		AF0000000000000000000035 /* Wurda in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000003B /* Wurda */; };
+		AF0000000000000000000036 /* WurdaDesign in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000003C /* WurdaDesign */; };
+		AF0000000000000000000037 /* WurdaDesignUI in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000003D /* WurdaDesignUI */; };
+		AF0000000000000000000018 /* WurdaDictionaryCore in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000000E /* WurdaDictionaryCore */; };
+		AF0000000000000000000019 /* WurdaDictionaryIOS in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000000F /* WurdaDictionaryIOS */; };
+		AF0000000000000000000028 /* WurdaDictionaryCore in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000002E /* WurdaDictionaryCore */; };
+		AF0000000000000000000029 /* WurdaDictionaryMac in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000002F /* WurdaDictionaryMac */; };
+		AF0000000000000000000038 /* WurdaDictionaryCore in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000003E /* WurdaDictionaryCore */; };
+		AF0000000000000000000039 /* WurdaDictionaryWatch in Frameworks */ = {isa = PBXBuildFile; productRef = AF000000000000000000003F /* WurdaDictionaryWatch */; };
+		FB0000000000000000000001 /* OldNorseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000001 /* OldNorseConfig.swift */; };
+		FB0000000000000000000002 /* OldNorseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000001 /* OldNorseConfig.swift */; };
+		FB0000000000000000000003 /* OldNorseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000001 /* OldNorseConfig.swift */; };
+		FB0000000000000000000004 /* OldNorseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000001 /* OldNorseConfig.swift */; };
+		FB0000000000000000000005 /* OldNorseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000001 /* OldNorseConfig.swift */; };
+		FB0000000000000000000006 /* OldNorseConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000001 /* OldNorseConfig.swift */; };
+		FB0000000000000000000011 /* OldNorseDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000002 /* OldNorseDataTests.swift */; };
+		FB0000000000000000000012 /* OldNorseDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000002 /* OldNorseDataTests.swift */; };
+		FB0000000000000000000021 /* OldNorseMacTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000003 /* OldNorseMacTests.swift */; };
+		FB0000000000000000000031 /* OldNorseWatchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000004 /* OldNorseWatchTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		A1EF26852A77EE5700BA9F69 /* PBXContainerItemProxy */ = {
+		AE0000000000000000000001 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = A14FC4212A6185A7009D91EC /* Project object */;
+			containerPortal = AA0000000000000000000001 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = A1F6CDAA2A75A743006F020E;
-			remoteInfo = "OldNorseDictionaryWatchOs Watch App";
-		};
-		A1F2B8972A768F54003EBF17 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = A14FC4212A6185A7009D91EC /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = A14FC4282A6185A7009D91EC;
+			remoteGlobalIDString = AB0000000000000000000001;
 			remoteInfo = OldNorseDictionary;
 		};
-		A1F6CDCC2A75A744006F020E /* PBXContainerItemProxy */ = {
+		950000000000000000000002 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = A14FC4212A6185A7009D91EC /* Project object */;
+			containerPortal = AA0000000000000000000001 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = A1F6CDAA2A75A743006F020E;
-			remoteInfo = "OldNorseDictionaryWatchOs Watch App";
+			remoteGlobalIDString = AB0000000000000000000001;
+			remoteInfo = OldNorseDictionary;
+		};
+		AE0000000000000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AB0000000000000000000005;
+			remoteInfo = OldNorseDictionaryWatch;
+		};
+		AE0000000000000000000004 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AB0000000000000000000003;
+			remoteInfo = OldNorseDictionaryMac;
+		};
+		AE0000000000000000000005 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AB0000000000000000000005;
+			remoteInfo = OldNorseDictionaryWatch;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		A1F6CDCF2A75A744006F020E /* Embed Watch Content */ = {
+		AD0000000000000000000099 /* Embed Watch Content */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
 			dstSubfolderSpec = 16;
 			files = (
-				A1F6CDCE2A75A744006F020E /* OldNorseDictionaryWatchOs Watch App.app in Embed Watch Content */,
+				140000000000000000000017 /* OldNorseDictionaryWatch.app in Embed Watch Content */,
 			);
 			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -87,55 +122,100 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		A11F08822B2A5E0900752BD2 /* DynamicTableVerbs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DynamicTableVerbs.swift; sourceTree = "<group>"; };
-		A13F2D552B323072003B1692 /* Tense.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tense.swift; sourceTree = "<group>"; };
-		A14FC4292A6185A7009D91EC /* OldNorseDictionary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OldNorseDictionary.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A14FC42C2A6185A7009D91EC /* OldNorseDictionaryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OldNorseDictionaryApp.swift; sourceTree = "<group>"; };
-		A14FC4302A6185A7009D91EC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A14FC4322A6185A7009D91EC /* OldNorseDictionary.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OldNorseDictionary.entitlements; sourceTree = "<group>"; };
-		A14FC4572A619670009D91EC /* WordsData.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = WordsData.json; sourceTree = "<group>"; };
-		A15829422A66BEF700BD97D4 /* Word.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Word.swift; sourceTree = "<group>"; };
-		A15829442A66BF9D00BD97D4 /* Conjugation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conjugation.swift; sourceTree = "<group>"; };
-		A158294C2A66DDCB00BD97D4 /* WordDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordDetailView.swift; sourceTree = "<group>"; };
-		A158294E2A66DE0500BD97D4 /* WordSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchView.swift; sourceTree = "<group>"; };
-		A15829502A66DE4600BD97D4 /* WordSearchController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchController.swift; sourceTree = "<group>"; };
-		A15829522A67DBCB00BD97D4 /* Case.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Case.swift; sourceTree = "<group>"; };
-		A15829562A67DE7300BD97D4 /* Person.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Person.swift; sourceTree = "<group>"; };
-		A15829582A68249100BD97D4 /* Number.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Number.swift; sourceTree = "<group>"; };
-		A15ECE872B5C58DE003BFDFF /* Mood.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mood.swift; sourceTree = "<group>"; };
-		A15ECE8A2B5C6657003BFDFF /* Formation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formation.swift; sourceTree = "<group>"; };
-		A1C92F8C2ABCBEEB0015F5C0 /* DynamicTable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DynamicTable.swift; sourceTree = "<group>"; };
-		A1EED5F42AB4B04D00FDD617 /* Gender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gender.swift; sourceTree = "<group>"; };
-		A1F2B8502A76696F003EBF17 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
-		A1F2B8512A76696F003EBF17 /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
-		A1F2B8522A76696F003EBF17 /* PrivacyPolicy.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = PrivacyPolicy.md; sourceTree = "<group>"; };
-		A1F2B8572A767231003EBF17 /* WordService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordService.swift; sourceTree = "<group>"; };
-		A1F2B8892A768CAC003EBF17 /* WordServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordServiceTests.swift; sourceTree = "<group>"; };
-		A1F2B88B2A768D04003EBF17 /* WordSearchControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordSearchControllerTests.swift; sourceTree = "<group>"; };
-		A1F2B8932A768F54003EBF17 /* OldNorseDictionaryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OldNorseDictionaryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		A1F2B89F2A769057003EBF17 /* OldNorseDictionaryUnitTests.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = OldNorseDictionaryUnitTests.xctestplan; sourceTree = "<group>"; };
-		A1F6CDAB2A75A743006F020E /* OldNorseDictionaryWatchOs Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "OldNorseDictionaryWatchOs Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		A1F6CDAD2A75A743006F020E /* OldNorseDictionaryWatchOsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OldNorseDictionaryWatchOsApp.swift; sourceTree = "<group>"; };
-		A1F6CDAF2A75A743006F020E /* WordListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordListView.swift; sourceTree = "<group>"; };
-		A1F6CDB12A75A744006F020E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		/* Products */
+		AC0000000000000000000001 /* OldNorseDictionary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OldNorseDictionary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC0000000000000000000002 /* OldNorseDictionaryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OldNorseDictionaryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		920000000000000000000001 /* OldNorseDictionaryUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OldNorseDictionaryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC0000000000000000000003 /* Old Norse Dictionary.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Old Norse Dictionary.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC0000000000000000000004 /* OldNorseDictionaryMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OldNorseDictionaryMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC0000000000000000000005 /* OldNorseDictionaryWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OldNorseDictionaryWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC0000000000000000000006 /* OldNorseDictionaryWatchTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = OldNorseDictionaryWatchTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		/* Shared */
+		21000000000000000000000C /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Shared/Resources/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
+
+		/* iOS */
+		220000000000000000000001 /* OldNorseDictionaryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platforms/iOS/App/OldNorseDictionaryApp.swift; sourceTree = SOURCE_ROOT; };
+		220000000000000000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Platforms/iOS/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		220000000000000000000017 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Platforms/iOS/Info.plist; sourceTree = SOURCE_ROOT; };
+
+		/* macOS */
+		230000000000000000000001 /* OldNorseDictionaryMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platforms/macOS/App/OldNorseDictionaryMacApp.swift; sourceTree = SOURCE_ROOT; };
+		230000000000000000000002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Platforms/macOS/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		230000000000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Platforms/macOS/Info.plist; sourceTree = SOURCE_ROOT; };
+		230000000000000000000004 /* OldNorseDictionaryMac.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Platforms/macOS/OldNorseDictionaryMac.entitlements; sourceTree = SOURCE_ROOT; };
+
+		/* watchOS */
+		240000000000000000000001 /* OldNorseDictionaryWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Platforms/watchOS/App/OldNorseDictionaryWatchApp.swift; sourceTree = SOURCE_ROOT; };
+		240000000000000000000002 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Platforms/watchOS/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		240000000000000000000003 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Platforms/watchOS/Info.plist; sourceTree = SOURCE_ROOT; };
+
+		/* Tests */
+		FA0000000000000000000001 /* OldNorseConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/Config/OldNorseConfig.swift; sourceTree = "<group>"; };
+		FA0000000000000000000002 /* OldNorseDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/Shared/OldNorseDataTests.swift; sourceTree = "<group>"; };
+		FA0000000000000000000003 /* OldNorseMacTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/macOS/OldNorseMacTests.swift; sourceTree = "<group>"; };
+		FA0000000000000000000004 /* OldNorseWatchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/watchOS/OldNorseWatchTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		A14FC4262A6185A7009D91EC /* Frameworks */ = {
+		AD0000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF0000000000000000000015 /* Wurda in Frameworks */,
+				AF0000000000000000000016 /* WurdaDesign in Frameworks */,
+				AF0000000000000000000017 /* WurdaDesignUI in Frameworks */,
+				AF0000000000000000000018 /* WurdaDictionaryCore in Frameworks */,
+				AF0000000000000000000019 /* WurdaDictionaryIOS in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD0000000000000000000022 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF0000000000000000000025 /* Wurda in Frameworks */,
+				AF0000000000000000000026 /* WurdaDesign in Frameworks */,
+				AF0000000000000000000027 /* WurdaDesignUI in Frameworks */,
+				AF0000000000000000000028 /* WurdaDictionaryCore in Frameworks */,
+				AF0000000000000000000029 /* WurdaDictionaryMac in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD0000000000000000000032 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF0000000000000000000035 /* Wurda in Frameworks */,
+				AF0000000000000000000036 /* WurdaDesign in Frameworks */,
+				AF0000000000000000000037 /* WurdaDesignUI in Frameworks */,
+				AF0000000000000000000038 /* WurdaDictionaryCore in Frameworks */,
+				AF0000000000000000000039 /* WurdaDictionaryWatch in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD0000000000000000000006 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A1F2B8902A768F54003EBF17 /* Frameworks */ = {
+		AD0000000000000000000026 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A1F6CDA82A75A743006F020E /* Frameworks */ = {
+		AD0000000000000000000036 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		940000000000000000000002 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -145,669 +225,1074 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		A14FC4202A6185A7009D91EC = {
+		AA0000000000000000000002 = {
 			isa = PBXGroup;
 			children = (
-				A1F2B8512A76696F003EBF17 /* LICENSE */,
-				A1F2B8522A76696F003EBF17 /* PrivacyPolicy.md */,
-				A1F2B8502A76696F003EBF17 /* README.md */,
-				A1F6CDE02A75AC1A006F020E /* Assets */,
-				A1F2B8802A768C5F003EBF17 /* Tests */,
-				A14FC42A2A6185A7009D91EC /* Products */,
-				A1F2B8462A7667C8003EBF17 /* Source */,
-				A1F2B84F2A76693B003EBF17 /* WatchOSApp */,
+				AA0000000000000000000010 /* Shared */,
+				AA0000000000000000000011 /* Platforms */,
+				AA0000000000000000000012 /* Tests */,
+				AA0000000000000000000004 /* OldNorseDictionaryTests */,
+				930000000000000000000001 /* OldNorseDictionaryUITests */,
+				AA0000000000000000000005 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		A14FC42A2A6185A7009D91EC /* Products */ = {
+		AA0000000000000000000010 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
-				A14FC4292A6185A7009D91EC /* OldNorseDictionary.app */,
-				A1F6CDAB2A75A743006F020E /* OldNorseDictionaryWatchOs Watch App.app */,
-				A1F2B8932A768F54003EBF17 /* OldNorseDictionaryTests.xctest */,
+				FA0000000000000000000004 /* OldNorseWatchTests.swift */,
+				FA0000000000000000000003 /* OldNorseMacTests.swift */,
+				FA0000000000000000000002 /* OldNorseDataTests.swift */,
+				FA0000000000000000000001 /* OldNorseConfig.swift */,
+				21000000000000000000000C /* PrivacyInfo.xcprivacy */,
+			);
+			name = Shared;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000011 /* Platforms */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000021 /* iOS */,
+				AA0000000000000000000022 /* macOS */,
+				AA0000000000000000000023 /* watchOS */,
+			);
+			name = Platforms;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000021 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				220000000000000000000001 /* OldNorseDictionaryApp.swift */,
+				220000000000000000000016 /* Assets.xcassets */,
+				220000000000000000000017 /* Info.plist */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000022 /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				230000000000000000000001 /* OldNorseDictionaryMacApp.swift */,
+				230000000000000000000002 /* Assets.xcassets */,
+				230000000000000000000003 /* Info.plist */,
+				230000000000000000000004 /* OldNorseDictionaryMac.entitlements */,
+			);
+			name = macOS;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000023 /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				240000000000000000000001 /* OldNorseDictionaryWatchApp.swift */,
+				240000000000000000000002 /* Assets.xcassets */,
+				240000000000000000000003 /* Info.plist */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000012 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000004 /* OldNorseDictionaryTests */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = OldNorseDictionaryTests;
+			sourceTree = "<group>";
+		};
+		930000000000000000000001 /* OldNorseDictionaryUITests */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = OldNorseDictionaryUITests;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AC0000000000000000000001 /* OldNorseDictionary.app */,
+				AC0000000000000000000002 /* OldNorseDictionaryTests.xctest */,
+				920000000000000000000001 /* OldNorseDictionaryUITests.xctest */,
+				AC0000000000000000000003 /* Old Norse Dictionary.app */,
+				AC0000000000000000000004 /* OldNorseDictionaryMacTests.xctest */,
+				AC0000000000000000000005 /* OldNorseDictionaryWatch.app */,
+				AC0000000000000000000006 /* OldNorseDictionaryWatchTests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		A1F2B8462A7667C8003EBF17 /* Source */ = {
-			isa = PBXGroup;
-			children = (
-				A14FC4322A6185A7009D91EC /* OldNorseDictionary.entitlements */,
-				A14FC42C2A6185A7009D91EC /* OldNorseDictionaryApp.swift */,
-				A14FC4302A6185A7009D91EC /* Assets.xcassets */,
-				A1F2B8492A7667DF003EBF17 /* Controllers */,
-				A1F2B8472A7667D2003EBF17 /* Models */,
-				A1F2B8562A767225003EBF17 /* Services */,
-				A1F2B8482A7667D9003EBF17 /* Views */,
-			);
-			path = Source;
-			sourceTree = "<group>";
-		};
-		A1F2B8472A7667D2003EBF17 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				A15829422A66BEF700BD97D4 /* Word.swift */,
-				A15829442A66BF9D00BD97D4 /* Conjugation.swift */,
-				A15829522A67DBCB00BD97D4 /* Case.swift */,
-				A15829562A67DE7300BD97D4 /* Person.swift */,
-				A15829582A68249100BD97D4 /* Number.swift */,
-				A1EED5F42AB4B04D00FDD617 /* Gender.swift */,
-				A13F2D552B323072003B1692 /* Tense.swift */,
-				A15ECE872B5C58DE003BFDFF /* Mood.swift */,
-				A15ECE8A2B5C6657003BFDFF /* Formation.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		A1F2B8482A7667D9003EBF17 /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				A158294C2A66DDCB00BD97D4 /* WordDetailView.swift */,
-				A158294E2A66DE0500BD97D4 /* WordSearchView.swift */,
-				A1C92F8C2ABCBEEB0015F5C0 /* DynamicTable.swift */,
-				A11F08822B2A5E0900752BD2 /* DynamicTableVerbs.swift */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		A1F2B8492A7667DF003EBF17 /* Controllers */ = {
-			isa = PBXGroup;
-			children = (
-				A15829502A66DE4600BD97D4 /* WordSearchController.swift */,
-			);
-			path = Controllers;
-			sourceTree = "<group>";
-		};
-		A1F2B84F2A76693B003EBF17 /* WatchOSApp */ = {
-			isa = PBXGroup;
-			children = (
-				A1F6CDAD2A75A743006F020E /* OldNorseDictionaryWatchOsApp.swift */,
-				A1F6CDAF2A75A743006F020E /* WordListView.swift */,
-				A1F6CDB12A75A744006F020E /* Assets.xcassets */,
-			);
-			path = WatchOSApp;
-			sourceTree = "<group>";
-		};
-		A1F2B8562A767225003EBF17 /* Services */ = {
-			isa = PBXGroup;
-			children = (
-				A1F2B8572A767231003EBF17 /* WordService.swift */,
-			);
-			path = Services;
-			sourceTree = "<group>";
-		};
-		A1F2B8802A768C5F003EBF17 /* Tests */ = {
-			isa = PBXGroup;
-			children = (
-				A1F2B8882A768C86003EBF17 /* UnitTests */,
-			);
-			path = Tests;
-			sourceTree = "<group>";
-		};
-		A1F2B8882A768C86003EBF17 /* UnitTests */ = {
-			isa = PBXGroup;
-			children = (
-				A1F2B8892A768CAC003EBF17 /* WordServiceTests.swift */,
-				A1F2B88B2A768D04003EBF17 /* WordSearchControllerTests.swift */,
-				A1F2B89F2A769057003EBF17 /* OldNorseDictionaryUnitTests.xctestplan */,
-			);
-			path = UnitTests;
-			sourceTree = "<group>";
-		};
-		A1F6CDE02A75AC1A006F020E /* Assets */ = {
-			isa = PBXGroup;
-			children = (
-				A14FC4572A619670009D91EC /* WordsData.json */,
-			);
-			path = Assets;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A14FC4282A6185A7009D91EC /* OldNorseDictionary */ = {
+		AB0000000000000000000001 /* OldNorseDictionary */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A14FC44E2A6185A8009D91EC /* Build configuration list for PBXNativeTarget "OldNorseDictionary" */;
+			buildConfigurationList = D90000000000000000000002 /* Build configuration list for PBXNativeTarget "OldNorseDictionary" */;
 			buildPhases = (
-				A14FC4252A6185A7009D91EC /* Sources */,
-				A14FC4262A6185A7009D91EC /* Frameworks */,
-				A14FC4272A6185A7009D91EC /* Resources */,
-				A1F6CDCF2A75A744006F020E /* Embed Watch Content */,
+				AD0000000000000000000001 /* Sources */,
+				AD0000000000000000000002 /* Frameworks */,
+				AD0000000000000000000003 /* Resources */,
+				AD0000000000000000000004 /* Copy Verified Packs */,
+				AD0000000000000000000099 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				A1F6CDCD2A75A744006F020E /* PBXTargetDependency */,
+				AE000000000000000000000A /* PBXTargetDependency */,
 			);
 			name = OldNorseDictionary;
+			packageProductDependencies = (
+				AF000000000000000000000B /* Wurda */,
+				AF000000000000000000000C /* WurdaDesign */,
+				AF000000000000000000000D /* WurdaDesignUI */,
+				AF000000000000000000000E /* WurdaDictionaryCore */,
+				AF000000000000000000000F /* WurdaDictionaryIOS */,
+			);
 			productName = OldNorseDictionary;
-			productReference = A14FC4292A6185A7009D91EC /* OldNorseDictionary.app */;
+			productReference = AC0000000000000000000001 /* OldNorseDictionary.app */;
 			productType = "com.apple.product-type.application";
 		};
-		A1F2B8922A768F54003EBF17 /* OldNorseDictionaryTests */ = {
+		AB0000000000000000000002 /* OldNorseDictionaryTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A1F2B8992A768F54003EBF17 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryTests" */;
+			buildConfigurationList = D90000000000000000000003 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryTests" */;
 			buildPhases = (
-				A1F2B88F2A768F54003EBF17 /* Sources */,
-				A1F2B8902A768F54003EBF17 /* Frameworks */,
-				A1F2B8912A768F54003EBF17 /* Resources */,
+				AD0000000000000000000005 /* Sources */,
+				AD0000000000000000000006 /* Frameworks */,
+				AD0000000000000000000007 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				A1F2B8982A768F54003EBF17 /* PBXTargetDependency */,
-				A1EF26862A77EE5700BA9F69 /* PBXTargetDependency */,
+				AE0000000000000000000002 /* PBXTargetDependency */,
 			);
 			name = OldNorseDictionaryTests;
 			productName = OldNorseDictionaryTests;
-			productReference = A1F2B8932A768F54003EBF17 /* OldNorseDictionaryTests.xctest */;
+			productReference = AC0000000000000000000002 /* OldNorseDictionaryTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		A1F6CDAA2A75A743006F020E /* OldNorseDictionaryWatchOs Watch App */ = {
+		AB0000000000000000000003 /* OldNorseDictionaryMac */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A1F6CDD62A75A744006F020E /* Build configuration list for PBXNativeTarget "OldNorseDictionaryWatchOs Watch App" */;
+			buildConfigurationList = D90000000000000000000022 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryMac" */;
 			buildPhases = (
-				A1F6CDA72A75A743006F020E /* Sources */,
-				A1F6CDA82A75A743006F020E /* Frameworks */,
-				A1F6CDA92A75A743006F020E /* Resources */,
+				AD0000000000000000000021 /* Sources */,
+				AD0000000000000000000022 /* Frameworks */,
+				AD0000000000000000000023 /* Resources */,
+				AD0000000000000000000024 /* Copy Verified Packs */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = "OldNorseDictionaryWatchOs Watch App";
-			productName = "OldNorseDictionaryWatchOs Watch App";
-			productReference = A1F6CDAB2A75A743006F020E /* OldNorseDictionaryWatchOs Watch App.app */;
+			name = OldNorseDictionaryMac;
+			packageProductDependencies = (
+				AF000000000000000000002B /* Wurda */,
+				AF000000000000000000002C /* WurdaDesign */,
+				AF000000000000000000002D /* WurdaDesignUI */,
+				AF000000000000000000002E /* WurdaDictionaryCore */,
+				AF000000000000000000002F /* WurdaDictionaryMac */,
+			);
+			productName = "Old Norse Dictionary";
+			productReference = AC0000000000000000000003 /* Old Norse Dictionary.app */;
 			productType = "com.apple.product-type.application";
+		};
+		AB0000000000000000000004 /* OldNorseDictionaryMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D90000000000000000000023 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryMacTests" */;
+			buildPhases = (
+				AD0000000000000000000025 /* Sources */,
+				AD0000000000000000000026 /* Frameworks */,
+				AD0000000000000000000027 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AE000000000000000000000B /* PBXTargetDependency */,
+			);
+			name = OldNorseDictionaryMacTests;
+			productName = OldNorseDictionaryMacTests;
+			productReference = AC0000000000000000000004 /* OldNorseDictionaryMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AB0000000000000000000005 /* OldNorseDictionaryWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D90000000000000000000032 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryWatch" */;
+			buildPhases = (
+				AD0000000000000000000031 /* Sources */,
+				AD0000000000000000000032 /* Frameworks */,
+				AD0000000000000000000033 /* Resources */,
+				AD0000000000000000000034 /* Copy Verified Packs */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OldNorseDictionaryWatch;
+			packageProductDependencies = (
+				AF000000000000000000003B /* Wurda */,
+				AF000000000000000000003C /* WurdaDesign */,
+				AF000000000000000000003D /* WurdaDesignUI */,
+				AF000000000000000000003E /* WurdaDictionaryCore */,
+				AF000000000000000000003F /* WurdaDictionaryWatch */,
+			);
+			productName = OldNorseDictionaryWatch;
+			productReference = AC0000000000000000000005 /* OldNorseDictionaryWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AB0000000000000000000006 /* OldNorseDictionaryWatchTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D90000000000000000000033 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryWatchTests" */;
+			buildPhases = (
+				AD0000000000000000000035 /* Sources */,
+				AD0000000000000000000036 /* Frameworks */,
+				AD0000000000000000000037 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AE000000000000000000000C /* PBXTargetDependency */,
+			);
+			name = OldNorseDictionaryWatchTests;
+			productName = OldNorseDictionaryWatchTests;
+			productReference = AC0000000000000000000006 /* OldNorseDictionaryWatchTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		A14FC4212A6185A7009D91EC /* Project object */ = {
+		AA0000000000000000000001 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1430;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 2700;
 				TargetAttributes = {
-					A14FC4282A6185A7009D91EC = {
-						CreatedOnToolsVersion = 14.3.1;
+					AB0000000000000000000001 = {
+						CreatedOnToolsVersion = 27.0;
 					};
-					A1F2B8922A768F54003EBF17 = {
-						CreatedOnToolsVersion = 14.3.1;
-						TestTargetID = A14FC4282A6185A7009D91EC;
+					AB0000000000000000000002 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = AB0000000000000000000001;
 					};
-					A1F6CDAA2A75A743006F020E = {
-						CreatedOnToolsVersion = 14.3.1;
+					AB0000000000000000000003 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					AB0000000000000000000004 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = AB0000000000000000000003;
+					};
+					AB0000000000000000000005 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					AB0000000000000000000006 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = AB0000000000000000000005;
 					};
 				};
 			};
-			buildConfigurationList = A14FC4242A6185A7009D91EC /* Build configuration list for PBXProject "OldNorseDictionary" */;
-			compatibilityVersion = "Xcode 14.0";
+			buildConfigurationList = D90000000000000000000001 /* Build configuration list for PBXProject "OldNorseDictionary" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = A14FC4202A6185A7009D91EC;
-			productRefGroup = A14FC42A2A6185A7009D91EC /* Products */;
+			mainGroup = AA0000000000000000000002;
+			packageReferences = (
+				AF0000000000000000000001 /* XCRemoteSwiftPackageReference "wurda-swift" */,
+				AF0000000000000000000002 /* XCRemoteSwiftPackageReference "wurda-design" */,
+				AF0000000000000000000003 /* XCRemoteSwiftPackageReference "wurda-dictionary-ui" */,
+			);
+			productRefGroup = AA0000000000000000000005 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A14FC4282A6185A7009D91EC /* OldNorseDictionary */,
-				A1F6CDAA2A75A743006F020E /* OldNorseDictionaryWatchOs Watch App */,
-				A1F2B8922A768F54003EBF17 /* OldNorseDictionaryTests */,
+				AB0000000000000000000001 /* OldNorseDictionary */,
+				AB0000000000000000000002 /* OldNorseDictionaryTests */,
+				AB0000000000000000000003 /* OldNorseDictionaryMac */,
+				AB0000000000000000000004 /* OldNorseDictionaryMacTests */,
+				AB0000000000000000000005 /* OldNorseDictionaryWatch */,
+				AB0000000000000000000006 /* OldNorseDictionaryWatchTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		A14FC4272A6185A7009D91EC /* Resources */ = {
+		AD0000000000000000000003 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1F2B8532A76696F003EBF17 /* README.md in Resources */,
-				A14FC4582A619670009D91EC /* WordsData.json in Resources */,
-				A1F2B8542A76696F003EBF17 /* LICENSE in Resources */,
-				A1F2B8552A76696F003EBF17 /* PrivacyPolicy.md in Resources */,
-				A14FC4312A6185A7009D91EC /* Assets.xcassets in Resources */,
+				140000000000000000000016 /* Assets.xcassets in Resources */,
+				11000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A1F2B8912A768F54003EBF17 /* Resources */ = {
+		AD0000000000000000000023 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				150000000000000000000002 /* Assets.xcassets in Resources */,
+				12000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD0000000000000000000033 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				160000000000000000000002 /* Assets.xcassets in Resources */,
+				13000000000000000000000C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD0000000000000000000007 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A1F6CDA92A75A743006F020E /* Resources */ = {
+		AD0000000000000000000027 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1F6CDE12A75AC3B006F020E /* WordsData.json in Resources */,
-				A1F6CDB22A75A744006F020E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD0000000000000000000037 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		940000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		AD0000000000000000000004 /* Copy Verified Packs */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Verified Packs";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\nSRC=\"${SRCROOT}/Resources/Packs\"\nDST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Packs\"\nif [ -d \"${SRC}\" ]; then\n  rm -rf \"${DST}\"\n  mkdir -p \"${DST}\"\n  for f in \"${SRC}\"/*.wpk \"${SRC}\"/*.wpk.minisig \"${SRC}\"/word-index.json; do\n    if [ -f \"$f\" ]; then\n      cp -f \"$f\" \"${DST}/\"\n    fi\n  done\nfi\nFONT_SRC=\"${SRCROOT}/Shared/Resources/Fonts\"\nFONT_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fonts\"\nif [ -d \"${FONT_SRC}\" ]; then\n  mkdir -p \"${FONT_DST}\"\n  cp -f \"${FONT_SRC}\"/*.ttf \"${FONT_DST}/\"\nfi\n";
+		};
+		AD0000000000000000000024 /* Copy Verified Packs */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Verified Packs";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\nSRC=\"${SRCROOT}/Resources/Packs\"\nDST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Packs\"\nif [ -d \"${SRC}\" ]; then\n  rm -rf \"${DST}\"\n  mkdir -p \"${DST}\"\n  for f in \"${SRC}\"/*.wpk \"${SRC}\"/*.wpk.minisig \"${SRC}\"/word-index.json; do\n    if [ -f \"$f\" ]; then\n      cp -f \"$f\" \"${DST}/\"\n    fi\n  done\nfi\nFONT_SRC=\"${SRCROOT}/Shared/Resources/Fonts\"\nFONT_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fonts\"\nif [ -d \"${FONT_SRC}\" ]; then\n  mkdir -p \"${FONT_DST}\"\n  cp -f \"${FONT_SRC}\"/*.ttf \"${FONT_DST}/\"\nfi\n";
+		};
+		AD0000000000000000000034 /* Copy Verified Packs */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Copy Verified Packs";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\nSRC=\"${SRCROOT}/Resources/Packs\"\nDST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Packs\"\nif [ -d \"${SRC}\" ]; then\n  rm -rf \"${DST}\"\n  mkdir -p \"${DST}\"\n  for f in \"${SRC}\"/*.wpk \"${SRC}\"/*.wpk.minisig \"${SRC}\"/word-index.json; do\n    if [ -f \"$f\" ]; then\n      cp -f \"$f\" \"${DST}/\"\n    fi\n  done\nfi\nFONT_SRC=\"${SRCROOT}/Shared/Resources/Fonts\"\nFONT_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fonts\"\nif [ -d \"${FONT_SRC}\" ]; then\n  mkdir -p \"${FONT_DST}\"\n  cp -f \"${FONT_SRC}\"/*.ttf \"${FONT_DST}/\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
-		A14FC4252A6185A7009D91EC /* Sources */ = {
+		AD0000000000000000000001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A15829452A66BF9D00BD97D4 /* Conjugation.swift in Sources */,
-				A1EED5F52AB4B04D00FDD617 /* Gender.swift in Sources */,
-				A14FC42D2A6185A7009D91EC /* OldNorseDictionaryApp.swift in Sources */,
-				A15829592A68249100BD97D4 /* Number.swift in Sources */,
-				A1F2B8582A767231003EBF17 /* WordService.swift in Sources */,
-				A13F2D562B323072003B1692 /* Tense.swift in Sources */,
-				A158294F2A66DE0500BD97D4 /* WordSearchView.swift in Sources */,
-				A1C92F8D2ABCBEEB0015F5C0 /* DynamicTable.swift in Sources */,
-				A158294D2A66DDCB00BD97D4 /* WordDetailView.swift in Sources */,
-				A15ECE8B2B5C6657003BFDFF /* Formation.swift in Sources */,
-				A15829512A66DE4600BD97D4 /* WordSearchController.swift in Sources */,
-				A15ECE882B5C58DE003BFDFF /* Mood.swift in Sources */,
-				A15829572A67DE7300BD97D4 /* Person.swift in Sources */,
-				A15829532A67DBCB00BD97D4 /* Case.swift in Sources */,
-				A15829432A66BEF700BD97D4 /* Word.swift in Sources */,
-				A11F08832B2A5E0900752BD2 /* DynamicTableVerbs.swift in Sources */,
+				FB0000000000000000000001 /* OldNorseConfig.swift in Sources */,
+				140000000000000000000001 /* OldNorseDictionaryApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A1F2B88F2A768F54003EBF17 /* Sources */ = {
+		AD0000000000000000000021 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1F2B89C2A768FB3003EBF17 /* WordServiceTests.swift in Sources */,
-				A1F2B89D2A768FB6003EBF17 /* WordSearchControllerTests.swift in Sources */,
+				FB0000000000000000000002 /* OldNorseConfig.swift in Sources */,
+				150000000000000000000001 /* OldNorseDictionaryMacApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		A1F6CDA72A75A743006F020E /* Sources */ = {
+		AD0000000000000000000031 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1F6CDDF2A75AB1F006F020E /* Number.swift in Sources */,
-				A1F6CDDA2A75A970006F020E /* WordSearchController.swift in Sources */,
-				A13F2D572B323072003B1692 /* Tense.swift in Sources */,
-				A1F6CDDD2A75AB1A006F020E /* Case.swift in Sources */,
-				A15ECE892B5C58DE003BFDFF /* Mood.swift in Sources */,
-				A1F6CDDC2A75AB18006F020E /* Conjugation.swift in Sources */,
-				A1F6CDDB2A75AB16006F020E /* Word.swift in Sources */,
-				A1F2B8592A7672B4003EBF17 /* WordService.swift in Sources */,
-				A15ECE8C2B5C6657003BFDFF /* Formation.swift in Sources */,
-				A1EED5F62AB4B04D00FDD617 /* Gender.swift in Sources */,
-				A1F6CDDE2A75AB1C006F020E /* Person.swift in Sources */,
-				A1F6CDB02A75A743006F020E /* WordListView.swift in Sources */,
-				A1F6CDAE2A75A743006F020E /* OldNorseDictionaryWatchOsApp.swift in Sources */,
+				FB0000000000000000000003 /* OldNorseConfig.swift in Sources */,
+				160000000000000000000001 /* OldNorseDictionaryWatchApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD0000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB0000000000000000000011 /* OldNorseDataTests.swift in Sources */,
+				FB0000000000000000000004 /* OldNorseConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD0000000000000000000025 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB0000000000000000000021 /* OldNorseMacTests.swift in Sources */,
+				FB0000000000000000000012 /* OldNorseDataTests.swift in Sources */,
+				FB0000000000000000000005 /* OldNorseConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD0000000000000000000035 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB0000000000000000000031 /* OldNorseWatchTests.swift in Sources */,
+				FB0000000000000000000006 /* OldNorseConfig.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		940000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		A1EF26862A77EE5700BA9F69 /* PBXTargetDependency */ = {
+		AE0000000000000000000002 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = A1F6CDAA2A75A743006F020E /* OldNorseDictionaryWatchOs Watch App */;
-			targetProxy = A1EF26852A77EE5700BA9F69 /* PBXContainerItemProxy */;
+			target = AB0000000000000000000001 /* OldNorseDictionary */;
+			targetProxy = AE0000000000000000000001 /* PBXContainerItemProxy */;
 		};
-		A1F2B8982A768F54003EBF17 /* PBXTargetDependency */ = {
+		950000000000000000000001 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = A14FC4282A6185A7009D91EC /* OldNorseDictionary */;
-			targetProxy = A1F2B8972A768F54003EBF17 /* PBXContainerItemProxy */;
+			target = AB0000000000000000000001 /* OldNorseDictionary */;
+			targetProxy = 950000000000000000000002 /* PBXContainerItemProxy */;
 		};
-		A1F6CDCD2A75A744006F020E /* PBXTargetDependency */ = {
+		AE000000000000000000000A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			platformFilter = ios;
-			target = A1F6CDAA2A75A743006F020E /* OldNorseDictionaryWatchOs Watch App */;
-			targetProxy = A1F6CDCC2A75A744006F020E /* PBXContainerItemProxy */;
+			target = AB0000000000000000000005 /* OldNorseDictionaryWatch */;
+			targetProxy = AE0000000000000000000003 /* PBXContainerItemProxy */;
+		};
+		AE000000000000000000000B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AB0000000000000000000003 /* OldNorseDictionaryMac */;
+			targetProxy = AE0000000000000000000004 /* PBXContainerItemProxy */;
+		};
+		AE000000000000000000000C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AB0000000000000000000005 /* OldNorseDictionaryWatch */;
+			targetProxy = AE0000000000000000000005 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		A14FC44C2A6185A8009D91EC /* Debug */ = {
+		D00000000000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf";
 				ENABLE_TESTABILITY = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
 				ONLY_ACTIVE_ARCH = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_COMPILATION_MODE = singlefile;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
-		A14FC44D2A6185A8009D91EC /* Release */ = {
+		D00000000000000000000002 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CLANG_ENABLE_MODULES = YES;
 				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Release;
 		};
-		A14FC44F2A6185A8009D91EC /* Debug */ = {
+		D10000000000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
-				CODE_SIGN_ENTITLEMENTS = Source/OldNorseDictionary.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2.0.9;
-				DEVELOPMENT_ASSET_PATHS = "";
-				DEVELOPMENT_TEAM = 4V482C5WA8;
-				ENABLE_HARDENED_RUNTIME = YES;
+				CURRENT_PROJECT_VERSION = 3;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 13.3;
-				MARKETING_VERSION = 2.0.9;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Platforms/iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		A14FC4502A6185A8009D91EC /* Release */ = {
+		D10000000000000000000002 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
-				CODE_SIGN_ENTITLEMENTS = Source/OldNorseDictionary.entitlements;
-				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2.0.9;
-				DEVELOPMENT_ASSET_PATHS = "";
-				DEVELOPMENT_TEAM = 4V482C5WA8;
-				ENABLE_HARDENED_RUNTIME = YES;
+				CURRENT_PROJECT_VERSION = 3;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
-				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
-				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
-				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
-				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 13.3;
-				MARKETING_VERSION = 2.0.9;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Platforms/iOS/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				PROVISIONING_PROFILE_SPECIFIER = "";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
-		A1F2B89A2A768F54003EBF17 /* Debug */ = {
+		D20000000000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4V482C5WA8;
+				CURRENT_PROJECT_VERSION = 3;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
-				MACOSX_DEPLOYMENT_TARGET = 13.3;
-				MARKETING_VERSION = 1.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 3.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OldNorseDictionary.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OldNorseDictionary";
 			};
 			name = Debug;
 		};
-		A1F2B89B2A768F54003EBF17 /* Release */ = {
+		D20000000000000000000002 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 4V482C5WA8;
+				CURRENT_PROJECT_VERSION = 3;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
-				MACOSX_DEPLOYMENT_TARGET = 13.3;
-				MARKETING_VERSION = 1.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 3.0.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OldNorseDictionary.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/OldNorseDictionary";
 			};
 			name = Release;
 		};
-		A1F6CDD02A75A744006F020E /* Debug */ = {
+		970000000000000000000001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2.0.9;
-				DEVELOPMENT_ASSET_PATHS = "";
-				DEVELOPMENT_TEAM = 4V482C5WA8;
-				ENABLE_PREVIEWS = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = OldNorseDictionaryWatchOs;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = Andskur.OldNorseDictionary;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 2.0.9;
-				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = watchos;
-				SKIP_INSTALL = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 4;
-				WATCHOS_DEPLOYMENT_TARGET = 9.4;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OldNorseDictionary;
 			};
 			name = Debug;
 		};
-		A1F6CDD12A75A744006F020E /* Release */ = {
+		970000000000000000000002 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = OldNorseDictionary;
+			};
+			name = Release;
+		};
+		D30000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Platforms/macOS/OldNorseDictionaryMac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2.0.9;
-				DEVELOPMENT_ASSET_PATHS = "";
-				DEVELOPMENT_TEAM = 4V482C5WA8;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = OldNorseDictionaryWatchOs;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
-				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = Andskur.OldNorseDictionary;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Platforms/macOS/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 2.0.9;
-				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary;
+				PRODUCT_MODULE_NAME = OldNorseDictionaryMac;
+				PRODUCT_NAME = "Old Norse Dictionary";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D30000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Platforms/macOS/OldNorseDictionaryMac.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Platforms/macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary;
+				PRODUCT_MODULE_NAME = OldNorseDictionaryMac;
+				PRODUCT_NAME = "Old Norse Dictionary";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		D40000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryMacTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Old Norse Dictionary.app/Contents/MacOS/Old Norse Dictionary";
+			};
+			name = Debug;
+		};
+		D40000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryMacTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Old Norse Dictionary.app/Contents/MacOS/Old Norse Dictionary";
+			};
+			name = Release;
+		};
+		D50000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_PREVIEWS = YES;
+				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Platforms/watchOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp;
+				PRODUCT_NAME = OldNorseDictionaryWatch;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 4;
-				VALIDATE_PRODUCT = YES;
-				WATCHOS_DEPLOYMENT_TARGET = 9.4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		D50000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_PREVIEWS = YES;
+				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Platforms/watchOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp;
+				PRODUCT_NAME = OldNorseDictionaryWatch;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Release;
+		};
+		D60000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OldNorseDictionaryWatch.app/OldNorseDictionaryWatch";
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+			};
+			name = Debug;
+		};
+		D60000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
+				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 3.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_TREAT_WARNINGS_AS_ERRORS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/OldNorseDictionaryWatch.app/OldNorseDictionaryWatch";
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A14FC4242A6185A7009D91EC /* Build configuration list for PBXProject "OldNorseDictionary" */ = {
+		D90000000000000000000001 /* Build configuration list for PBXProject "OldNorseDictionary" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A14FC44C2A6185A8009D91EC /* Debug */,
-				A14FC44D2A6185A8009D91EC /* Release */,
+				D00000000000000000000001 /* Debug */,
+				D00000000000000000000002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A14FC44E2A6185A8009D91EC /* Build configuration list for PBXNativeTarget "OldNorseDictionary" */ = {
+		D90000000000000000000002 /* Build configuration list for PBXNativeTarget "OldNorseDictionary" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A14FC44F2A6185A8009D91EC /* Debug */,
-				A14FC4502A6185A8009D91EC /* Release */,
+				D10000000000000000000001 /* Debug */,
+				D10000000000000000000002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A1F2B8992A768F54003EBF17 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryTests" */ = {
+		D90000000000000000000003 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A1F2B89A2A768F54003EBF17 /* Debug */,
-				A1F2B89B2A768F54003EBF17 /* Release */,
+				D20000000000000000000001 /* Debug */,
+				D20000000000000000000002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A1F6CDD62A75A744006F020E /* Build configuration list for PBXNativeTarget "OldNorseDictionaryWatchOs Watch App" */ = {
+		960000000000000000000001 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A1F6CDD02A75A744006F020E /* Debug */,
-				A1F6CDD12A75A744006F020E /* Release */,
+				970000000000000000000001 /* Debug */,
+				970000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D90000000000000000000022 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D30000000000000000000001 /* Debug */,
+				D30000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D90000000000000000000023 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D40000000000000000000001 /* Debug */,
+				D40000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D90000000000000000000032 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D50000000000000000000001 /* Debug */,
+				D50000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D90000000000000000000033 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryWatchTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D60000000000000000000001 /* Debug */,
+				D60000000000000000000002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AF0000000000000000000001 /* XCRemoteSwiftPackageReference "wurda-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/andskur/wurda-swift.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.10.0;
+			};
+		};
+		AF0000000000000000000002 /* XCRemoteSwiftPackageReference "wurda-design" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/andskur/wurda-design.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.1.0;
+			};
+		};
+		AF0000000000000000000003 /* XCRemoteSwiftPackageReference "wurda-dictionary-ui" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/andskur/wurda-dictionary-ui.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AF000000000000000000000B /* Wurda */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000001 /* XCRemoteSwiftPackageReference "wurda-swift" */;
+			productName = Wurda;
+		};
+		AF000000000000000000000C /* WurdaDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000002 /* XCRemoteSwiftPackageReference "wurda-design" */;
+			productName = WurdaDesign;
+		};
+		AF000000000000000000000D /* WurdaDesignUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000002 /* XCRemoteSwiftPackageReference "wurda-design" */;
+			productName = WurdaDesignUI;
+		};
+		AF000000000000000000002B /* Wurda */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000001 /* XCRemoteSwiftPackageReference "wurda-swift" */;
+			productName = Wurda;
+		};
+		AF000000000000000000002C /* WurdaDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000002 /* XCRemoteSwiftPackageReference "wurda-design" */;
+			productName = WurdaDesign;
+		};
+		AF000000000000000000002D /* WurdaDesignUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000002 /* XCRemoteSwiftPackageReference "wurda-design" */;
+			productName = WurdaDesignUI;
+		};
+		AF000000000000000000003B /* Wurda */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000001 /* XCRemoteSwiftPackageReference "wurda-swift" */;
+			productName = Wurda;
+		};
+		AF000000000000000000003C /* WurdaDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000002 /* XCRemoteSwiftPackageReference "wurda-design" */;
+			productName = WurdaDesign;
+		};
+		AF000000000000000000003D /* WurdaDesignUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000002 /* XCRemoteSwiftPackageReference "wurda-design" */;
+			productName = WurdaDesignUI;
+		};
+		AF000000000000000000000E /* WurdaDictionaryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000003 /* XCRemoteSwiftPackageReference "wurda-dictionary-ui" */;
+			productName = WurdaDictionaryCore;
+		};
+		AF000000000000000000000F /* WurdaDictionaryIOS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000003 /* XCRemoteSwiftPackageReference "wurda-dictionary-ui" */;
+			productName = WurdaDictionaryIOS;
+		};
+		AF000000000000000000002E /* WurdaDictionaryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000003 /* XCRemoteSwiftPackageReference "wurda-dictionary-ui" */;
+			productName = WurdaDictionaryCore;
+		};
+		AF000000000000000000002F /* WurdaDictionaryMac */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000003 /* XCRemoteSwiftPackageReference "wurda-dictionary-ui" */;
+			productName = WurdaDictionaryMac;
+		};
+		AF000000000000000000003E /* WurdaDictionaryCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000003 /* XCRemoteSwiftPackageReference "wurda-dictionary-ui" */;
+			productName = WurdaDictionaryCore;
+		};
+		AF000000000000000000003F /* WurdaDictionaryWatch */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AF0000000000000000000003 /* XCRemoteSwiftPackageReference "wurda-dictionary-ui" */;
+			productName = WurdaDictionaryWatch;
+		};
+/* End XCSwiftPackageProductDependency section */
+
 	};
-	rootObject = A14FC4212A6185A7009D91EC /* Project object */;
+	rootObject = AA0000000000000000000001 /* Project object */;
 }

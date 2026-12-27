@@ -1,0 +1,14 @@
+Old Norse Dictionary is a free, offline macOS reference for Old Norse, Old Gutnish, Younger Futhark runes, and 6,164 Viking Age and medieval runic inscriptions.
+
+Built natively for Apple silicon and Intel Macs, sandboxed, and completely offline.
+
+Features:
+- 30,737 Old Norse words (Wiktionary and Zoëga 1910) and 1,512 Old Gutnish words (Pipping 1905-1907)
+- 6,164 searchable runic inscriptions filtered by Viking Age, Medieval, Gotland, and country
+- Write and read Younger Futhark (long-branch, short-twig, staveless) and medieval runes
+- Paradigm tables with and without the definite article
+- Side-by-side Compare, Drafts, Verse helper, and Word of the day
+- Keyboard navigation (Cmd+F, Cmd+S, Cmd+[, Cmd+], Cmd+1-8) and dark mode
+- Local export and import for saved words and drafts
+
+No account, no tracking, no ads, no network requests.
