@@ -2,14 +2,14 @@
 set -euo pipefail
 
 # Prepares Resources/Photos/ from the pinned wurda-inscriptions photo release
-# using the shared script in wurda-dictionary-ui. Photos are gitignored.
+# using the shared script in wurda-dictionary-ui (pinned to 1.1.0). Photos are gitignored.
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 PACKS_DIR="${WURDA_PACKS_DIR:-${REPO_ROOT}/Resources/Packs}"
 OUT_DIR="${WURDA_PHOTOS_DIR:-${REPO_ROOT}/Resources/Photos}"
-UI_REV="17bde03373af3d899d54ee397f27f6d34137b9d3"
-TOOL_DIR="${WURDA_UI_PACKAGE_DIR:-${REPO_ROOT}/.build/wurda-dictionary-ui-${UI_REV:0:12}}"
+UI_TAG="1.1.0"
+TOOL_DIR="${WURDA_UI_PACKAGE_DIR:-${REPO_ROOT}/.build/wurda-dictionary-ui-${UI_TAG}}"
 VENV_DIR="${WURDA_PHOTOS_VENV:-${REPO_ROOT}/.build/photos-venv}"
 ARCHIVE_CACHE="${WURDA_PHOTOS_ARCHIVE_CACHE:-${REPO_ROOT}/.build/photos-archive}"
 
@@ -36,10 +36,7 @@ fi
 
 if [[ ! -d "${TOOL_DIR}" ]]; then
   mkdir -p "$(dirname "${TOOL_DIR}")"
-  git init "${TOOL_DIR}" >/dev/null
-  git -C "${TOOL_DIR}" remote add origin https://github.com/andskur/wurda-dictionary-ui.git
-  git -C "${TOOL_DIR}" fetch --depth 1 origin "${UI_REV}"
-  git -C "${TOOL_DIR}" checkout --detach "${UI_REV}"
+  git clone --depth 1 --branch "${UI_TAG}" https://github.com/andskur/wurda-dictionary-ui.git "${TOOL_DIR}"
 fi
 
 if [[ ! -x "${VENV_DIR}/bin/python" ]]; then

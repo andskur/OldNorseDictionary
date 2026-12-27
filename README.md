@@ -6,7 +6,7 @@ An offline dictionary of Old Norse and Old Gutnish with Younger Futhark and medi
 - **6,164 runic inscriptions** from the Viking Age (3,400), Medieval Scandinavia and North Atlantic (2,462), and medieval Gotland (302).
 - **Younger Futhark and medieval runes**: long-branch, short-twig, staveless (Hälsinge runes), and medieval runes, with a rune keyboard for reading.
 - **No account, no tracking, no ads, completely offline.** Saved words stay on your device (and sync between your iPhone and Apple Watch).
-- Built on the shared `wurda-dictionary-ui` Swift package, `wurda-design`, and `wurda-swift` (`0.10.0`).
+- Built on the shared `wurda-dictionary-ui` Swift package, `wurda-design`, and `wurda-swift` (`0.12.0`).
 
 ## Building
 

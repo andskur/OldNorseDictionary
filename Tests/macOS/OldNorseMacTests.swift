@@ -8,8 +8,8 @@ final class OldNorseMacTests: XCTestCase {
         let bundle = Bundle.main
         XCTAssertEqual(bundle.bundleIdentifier, "Andskur.OldNorseDictionary")
         XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String, "Old Norse Dictionary")
-        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String, "3.0.0")
-        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String, "4")
+        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String, "3.1.0")
+        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String, "5")
         XCTAssertNotNil(bundle.url(forResource: "BabelStoneRunicStaveless", withExtension: "ttf", subdirectory: "Fonts"))
         XCTAssertNotNil(bundle.url(forResource: "PrivacyInfo", withExtension: "xcprivacy"))
     }

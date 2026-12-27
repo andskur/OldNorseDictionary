@@ -102,7 +102,7 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: Resources/Photos
-          key: ${{ runner.os }}-ond-photos-f17178bcc482ec94d5266db437047c912d35502119930051b8e55eeacc092e9e-17bde03373af3d899d54ee397f27f6d34137b9d3-${{ hashFiles('scripts/fetch-photos.sh') }}
+          key: ${{ runner.os }}-ond-photos-f17178bcc482ec94d5266db437047c912d35502119930051b8e55eeacc092e9e-1.1.0-${{ hashFiles('scripts/fetch-photos.sh') }}
 
       - name: Fetch and prepare inscription photos
         if: steps.photos-cache.outputs.cache-hit != 'true'
@@ -157,7 +157,7 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: Resources/Photos
-          key: ${{ runner.os }}-ond-photos-f17178bcc482ec94d5266db437047c912d35502119930051b8e55eeacc092e9e-17bde03373af3d899d54ee397f27f6d34137b9d3-${{ hashFiles('scripts/fetch-photos.sh') }}
+          key: ${{ runner.os }}-ond-photos-f17178bcc482ec94d5266db437047c912d35502119930051b8e55eeacc092e9e-1.1.0-${{ hashFiles('scripts/fetch-photos.sh') }}
 
       - name: Fetch and prepare inscription photos
         if: steps.photos-cache.outputs.cache-hit != 'true'
