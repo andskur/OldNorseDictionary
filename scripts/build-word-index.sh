@@ -2,12 +2,12 @@
 set -euo pipefail
 
 # Builds Resources/Packs/word-index.json from the signed Old Norse lexicon and
-# inscription packs using WordIndexGenerator from wurda-dictionary-ui (pinned to 1.0.1).
+# inscription packs using WordIndexGenerator from wurda-dictionary-ui (pinned to 1.1.0).
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 PACKS_DIR="${WURDA_PACKS_DIR:-${REPO_ROOT}/Resources/Packs}"
-TOOL_TAG="1.0.1"
+TOOL_TAG="1.1.0"
 TOOL_DIR="${WURDA_UI_PACKAGE_DIR:-${REPO_ROOT}/.build/wurda-dictionary-ui-${TOOL_TAG}}"
 
 if [[ ! -d "${PACKS_DIR}" ]]; then

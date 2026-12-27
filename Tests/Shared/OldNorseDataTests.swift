@@ -140,6 +140,63 @@ final class OldNorseDataTests: XCTestCase {
         XCTAssertEqual(gotland.count, 302)
     }
 
+    #if !os(watchOS)
+    func testBundledPhotosMatchCountsAndRequiredInscriptions() async throws {
+        let store = InscriptionPhotoStore.loadFromBundle(
+            subdirectory: OldNorseConfig.current.photosSubdirectory
+        )
+        let summary = try XCTUnwrap(store.summary)
+        XCTAssertEqual(summary.photoCount, 1731)
+        XCTAssertEqual(summary.inscriptionsWithPhotosCount, 1731)
+        XCTAssertEqual(summary.linksOnlyCount, 1648)
+
+        for id in ["dr-42", "u-316"] {
+            if case .photos(let list) = await store.content(for: id) {
+                XCTAssertEqual(list.count, 1, "Expected 1 photo for \(id)")
+                let caption = InscriptionPhotoCaptionBuilder.caption(for: list[0].photo)
+                let links = caption.runs.compactMap(\.link)
+                XCTAssertTrue(links.contains(list[0].photo.licenceURL))
+                XCTAssertTrue(links.contains(list[0].photo.sourceURL))
+            } else {
+                XCTFail("Expected 1 photo for \(id)")
+            }
+        }
+
+        if case .linkOnly(let og136) = await store.content(for: "og-136") {
+            XCTAssertEqual(og136.label, "Swedish National Heritage Board")
+            XCTAssertEqual(og136.reason, .noOpenPhoto)
+            let notice = String(InscriptionPhotoCaptionBuilder.linkNotice(for: og136).characters)
+            XCTAssertTrue(notice.contains("We have no openly licensed photo of this find."))
+            XCTAssertTrue(notice.contains("See its pictures at Swedish National Heritage Board"))
+        } else {
+            XCTFail("Expected linkOnly for og-136")
+        }
+
+        for id in ["ol-7", "u-933", "u-938", "u-939", "u-940"] {
+            if case .linkOnly(let link) = await store.content(for: id) {
+                XCTAssertEqual(link.reason, .notBundled, "Expected .notBundled for \(id)")
+                XCTAssertEqual(link.label, "Wikimedia Commons", "Expected Wikimedia Commons for \(id)")
+                XCTAssertEqual(link.url.host, "commons.wikimedia.org", "Expected commons host for \(id)")
+                let notice = String(InscriptionPhotoCaptionBuilder.linkNotice(for: link).characters)
+                XCTAssertTrue(notice.contains("The photo of this find is not in the app."), "Unexpected notice for \(id): \(notice)")
+                XCTAssertTrue(notice.contains("See its pictures at Wikimedia Commons"), "Unexpected notice for \(id): \(notice)")
+                XCTAssertFalse(notice.contains("We have no openly licensed photo of this find."), "Unexpected notice for \(id): \(notice)")
+            } else {
+                XCTFail("Expected Wikimedia linkOnly for \(id)")
+            }
+        }
+
+        let gotlandContent = await store.content(for: "g-1")
+        XCTAssertEqual(gotlandContent, .none)
+
+        let service = try EngineService.loadFromBundle(config: OldNorseConfig.current)
+        let allIns = try await service.inscriptions().inscriptions
+        let medievalIns = try XCTUnwrap(allIns.first { $0.corpus == "medieval" })
+        let medievalContent = await store.content(for: medievalIns.id)
+        XCTAssertEqual(medievalContent, .none)
+    }
+    #endif
+
     func testRealEntrySourcesDisplayLabelsAndEnglishOnlyGlosses() async throws {
         let cfg = OldNorseConfig.current
         let service = try EngineService.loadFromBundle(config: cfg)

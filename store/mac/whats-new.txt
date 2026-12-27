@@ -1,12 +1,5 @@
-Version 3.0.0 is a completely new Old Norse Dictionary built from scratch on the open-source Wurda engine.
+New in Old Norse Dictionary 3.1.0 for Mac:
 
-What is new:
-- 30,737 Old Norse headwords (Wiktionary and Zoëga 1910) and 1,512 Old Gutnish words
-- 6,164 Viking Age, medieval, and Gotland runic inscriptions
-- Younger Futhark (long-branch, short-twig, staveless) and medieval runes
-- Full paradigm tables with and without the definite article
-- Compare, Drafts, Verse helper, and local export/import
-- English-only interface in this release; Russian is not included for now
-
-System requirements:
-- macOS 14 or later (Apple silicon and Intel)
+- 1,731 openly licensed photos and drawings of 1,731 Viking Age inscriptions, stored offline inside the app.
+- Click a photo to open it full screen and zoom in. Each picture shows its creator, licence, changes, and source directly below the image.
+- Inscriptions without a bundled photo link to their museum or Wikimedia Commons page when available, and full photo credits appear in Help > Data and licences.
