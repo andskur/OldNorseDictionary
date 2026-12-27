@@ -1193,8 +1193,8 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/andskur/wurda-swift.git";
 			requirement = {
-				kind = revision;
-				revision = 65b718acf4f07a0672b2103b0edc17d09c06aef8;
+				kind = exactVersion;
+				version = 0.12.0;
 			};
 		};
 		AF0000000000000000000002 /* XCRemoteSwiftPackageReference "wurda-design" */ = {
@@ -1210,7 +1210,7 @@
 			repositoryURL = "https://github.com/andskur/wurda-dictionary-ui.git";
 			requirement = {
 				kind = revision;
-				revision = 46dd3dbed68c75537fba3384e24e0280f8421d64;
+				revision = 17bde03373af3d899d54ee397f27f6d34137b9d3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
