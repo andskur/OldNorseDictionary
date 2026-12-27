@@ -25,6 +25,10 @@ final class OldNorseWatchTests: XCTestCase {
         XCTAssertEqual(bundle.object(forInfoDictionaryKey: "WKCompanionAppBundleIdentifier") as? String, "Andskur.OldNorseDictionary")
         XCTAssertNotNil(bundle.url(forResource: "PrivacyInfo", withExtension: "xcprivacy"))
         XCTAssertNotNil(bundle.url(forResource: "BabelStoneRunicStaveless", withExtension: "ttf", subdirectory: "Fonts"))
+        XCTAssertNil(bundle.url(forResource: "photos", withExtension: "json", subdirectory: "Photos"))
+        if let resURL = bundle.resourceURL {
+            XCTAssertFalse(FileManager.default.fileExists(atPath: resURL.appendingPathComponent("Photos").path))
+        }
 
         let beforeMB = Self.physFootprintMB()
         let start = CFAbsoluteTimeGetCurrent()

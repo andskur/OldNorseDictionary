@@ -39,7 +39,11 @@ struct OldNorseDictionaryMacApp: App {
         }
 
         Window("About \(OldNorseConfig.current.appDisplayName)", id: "about") {
-            MacAboutWindowView(config: OldNorseConfig.current, metadata: loadedMetadata)
+            MacAboutWindowView(
+                config: OldNorseConfig.current,
+                metadata: loadedMetadata,
+                photoSummary: appState.photoSummary
+            )
         }
         .windowResizability(.contentSize)
 
@@ -49,7 +53,11 @@ struct OldNorseDictionaryMacApp: App {
         .defaultSize(width: 680, height: 640)
 
         Window("Sources and licences", id: "data-licences") {
-            MacDataLicencesWindowView(config: OldNorseConfig.current, metadata: loadedMetadata)
+            MacDataLicencesWindowView(
+                config: OldNorseConfig.current,
+                metadata: loadedMetadata,
+                photoSummary: appState.photoSummary
+            )
         }
         .defaultSize(width: 680, height: 660)
     }
