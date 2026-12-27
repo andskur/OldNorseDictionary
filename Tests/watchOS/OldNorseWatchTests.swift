@@ -21,7 +21,7 @@ final class OldNorseWatchTests: XCTestCase {
         let bundle = Bundle.main
         XCTAssertEqual(bundle.bundleIdentifier, "Andskur.OldNorseDictionary.watchkitapp")
         XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String, "3.0.0")
-        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String, "3")
+        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String, "4")
         XCTAssertEqual(bundle.object(forInfoDictionaryKey: "WKCompanionAppBundleIdentifier") as? String, "Andskur.OldNorseDictionary")
         XCTAssertNotNil(bundle.url(forResource: "PrivacyInfo", withExtension: "xcprivacy"))
         XCTAssertNotNil(bundle.url(forResource: "BabelStoneRunicStaveless", withExtension: "ttf", subdirectory: "Fonts"))
@@ -45,5 +45,14 @@ final class OldNorseWatchTests: XCTestCase {
 
         XCTAssertEqual(king.hits.first?.entryId, "non/konungr-1")
         print(String(format: "WATCH_METRICS load=%.1fms search=%.1fms before=%.1fMB afterLoad=%.1fMB afterSearch=%.1fMB", loadMs, searchMs, beforeMB, afterLoadMB, afterSearchMB))
+
+        // Confirm Watch gloss helper keeps only English on Old Gutnish cunungr
+        let cunungrRes = try await service.entry(EntryRequest(idOrLemma: "gmq-ogt/cunungr-1", language: nil, withRunes: false))
+        guard case .found(let cunungr) = cunungrRes else {
+            return XCTFail("Expected found EntryDetail for gmq-ogt/cunungr-1")
+        }
+        let watchGloss = AppFormatting.primarySenseGlossText(from: cunungr.senses)
+        XCTAssertEqual(watchGloss, "king")
+        XCTAssertFalse(watchGloss.lowercased().contains("konung"))
     }
 }

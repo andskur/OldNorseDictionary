@@ -185,4 +185,91 @@ final class OldNorseDataTests: XCTestCase {
         XCTAssertEqual(medievalContent, .none)
     }
     #endif
+
+    func testRealEntrySourcesDisplayLabelsAndEnglishOnlyGlosses() async throws {
+        let cfg = OldNorseConfig.current
+        let service = try EngineService.loadFromBundle(config: cfg)
+
+        // 1. húskarl: Zoëga only (must not credit Wiktionary or CC BY-SA 4.0)
+        guard case .found(let huskarl) = try await service.entry(EntryRequest(idOrLemma: "non/huskarl-1", language: nil)) else {
+            return XCTFail("Expected found EntryDetail for non/huskarl-1")
+        }
+        let huskarlSources = AppFormatting.entrySourceAttributions(for: huskarl, config: cfg)
+        XCTAssertEqual(huskarlSources.count, 1)
+        XCTAssertFalse(huskarlSources[0].isWiktionary)
+        XCTAssertEqual(huskarlSources[0].displayName, "Zoëga (1910)")
+        XCTAssertEqual(huskarlSources[0].lineText, "Source: Zoëga (1910).")
+        XCTAssertNil(huskarlSources[0].linkTitle)
+        XCTAssertNil(huskarlSources[0].url)
+
+        let huskarlGroups = AppFormatting.groupSensesBySource(huskarl.senses)
+        XCTAssertEqual(huskarlGroups.count, 1)
+        XCTAssertEqual(huskarlGroups[0].label, "Zoëga (1910)")
+        XCTAssertFalse(huskarlGroups[0].glosses.isEmpty)
+
+        // abbadis: Zoëga only
+        guard case .found(let abbadis) = try await service.entry(EntryRequest(idOrLemma: "non/abbadis-1", language: nil)) else {
+            return XCTFail("Expected found EntryDetail for non/abbadis-1")
+        }
+        let abbadisSources = AppFormatting.entrySourceAttributions(for: abbadis, config: cfg)
+        XCTAssertEqual(abbadisSources.count, 1)
+        XCTAssertFalse(abbadisSources[0].isWiktionary)
+        XCTAssertEqual(abbadisSources[0].displayName, "Zoëga (1910)")
+        let abbadisGroups = AppFormatting.groupSensesBySource(abbadis.senses)
+        XCTAssertEqual(abbadisGroups.count, 1)
+        XCTAssertEqual(abbadisGroups[0].label, "Zoëga (1910)")
+
+        // 2. konungr: Wiktionary + Zoëga (1910), never raw "zoega-1910"
+        guard case .found(let konungr) = try await service.entry(EntryRequest(idOrLemma: "non/konungr-1", language: nil)) else {
+            return XCTFail("Expected found EntryDetail for non/konungr-1")
+        }
+        let konungrSources = AppFormatting.entrySourceAttributions(for: konungr, config: cfg)
+        XCTAssertEqual(konungrSources.count, 2)
+        XCTAssertTrue(konungrSources[0].isWiktionary)
+        XCTAssertTrue(konungrSources[0].lineText.contains("CC BY-SA 4.0"))
+        XCTAssertEqual(konungrSources[0].linkTitle, "View on Wiktionary")
+        XCTAssertNotNil(konungrSources[0].url)
+        XCTAssertFalse(konungrSources[1].isWiktionary)
+        XCTAssertEqual(konungrSources[1].displayName, "Zoëga (1910)")
+        XCTAssertNil(konungrSources[1].linkTitle)
+        XCTAssertNil(konungrSources[1].url)
+
+        let konungrGroups = AppFormatting.groupSensesBySource(konungr.senses)
+        XCTAssertEqual(konungrGroups.map(\.label), ["Wiktionary", "Zoëga (1910)"])
+        XCTAssertFalse(konungrGroups.contains { $0.label == "zoega-1910" })
+
+        // 3. cunungr (Old Gutnish): Pipping (1905-1907), English-only glosses
+        guard case .found(let cunungr) = try await service.entry(EntryRequest(idOrLemma: "gmq-ogt/cunungr-1", language: nil)) else {
+            return XCTFail("Expected found EntryDetail for gmq-ogt/cunungr-1")
+        }
+        let cunungrSources = AppFormatting.entrySourceAttributions(for: cunungr, config: cfg)
+        XCTAssertEqual(cunungrSources.count, 1)
+        XCTAssertFalse(cunungrSources[0].isWiktionary)
+        XCTAssertEqual(cunungrSources[0].displayName, "Pipping (1905-1907)")
+        XCTAssertEqual(cunungrSources[0].lineText, "Source: Pipping (1905-1907).")
+        XCTAssertNil(cunungrSources[0].linkTitle)
+        XCTAssertNil(cunungrSources[0].url)
+
+        let cunungrGroups = AppFormatting.groupSensesBySource(cunungr.senses)
+        XCTAssertEqual(cunungrGroups.count, 1)
+        XCTAssertEqual(cunungrGroups[0].label, "Pipping (1905-1907)")
+        XCTAssertTrue(cunungrGroups[0].glosses.contains("king"))
+        XCTAssertFalse(cunungrGroups[0].glosses.contains { $0.lowercased().contains("konung") })
+
+        XCTAssertEqual(AppFormatting.primarySenseGlossText(from: cunungr.senses), "king")
+        XCTAssertEqual(AppFormatting.compareMeaning(for: cunungr, fallback: "king; konung"), "king")
+    }
+
+    func testRealWordIndexPlacesQAcuteRightAfterQAndBeforeHyphen() async throws {
+        let cfg = OldNorseConfig.current
+        let service = try EngineService.loadFromBundle(config: cfg)
+        let bundle = await service.startupBundle()
+        let titles = WordIndexBrowsing.sections(from: bundle.wordIndex.entries, filter: .all, alphabet: cfg.alphabetConfig)
+            .map(\.displayTitle)
+        let qIndex = try XCTUnwrap(titles.firstIndex(of: "Ǫ"))
+        let qAcuteIndex = try XCTUnwrap(titles.firstIndex(of: "Ǫ\u{0301}"))
+        let hyphenIndex = try XCTUnwrap(titles.firstIndex(of: "-"))
+        XCTAssertEqual(qAcuteIndex, qIndex + 1, "Expected Ǫ́ immediately after Ǫ in \(titles.suffix(5))")
+        XCTAssertEqual(hyphenIndex, qAcuteIndex + 1, "Expected - immediately after Ǫ́ in \(titles.suffix(5))")
+    }
 }

@@ -227,11 +227,29 @@ jobs:
                       sys.exit(0)
           sys.exit(1)
           ')
-          xcodebuild test \
+          xcrun simctl boot "${watch_id}" 2>/dev/null || true
+          xcrun simctl bootstatus "${watch_id}" -b
+          set -o pipefail
+          if ! xcodebuild test \
             -project OldNorseDictionary.xcodeproj \
             -scheme OldNorseDictionaryWatch \
             -destination "platform=watchOS Simulator,id=${watch_id}" \
-            CODE_SIGNING_ALLOWED=NO
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee /tmp/watch-test.log; then
+            if grep -Eq "Failed to install or launch the test runner|Application has termination assertions" /tmp/watch-test.log; then
+              echo "Retrying watchOS tests once after simulator launch failure..."
+              xcrun simctl shutdown "${watch_id}" 2>/dev/null || true
+              xcrun simctl erase "${watch_id}"
+              xcrun simctl boot "${watch_id}"
+              xcrun simctl bootstatus "${watch_id}" -b
+              xcodebuild test \
+                -project OldNorseDictionary.xcodeproj \
+                -scheme OldNorseDictionaryWatch \
+                -destination "platform=watchOS Simulator,id=${watch_id}" \
+                CODE_SIGNING_ALLOWED=NO
+            else
+              exit 1
+            fi
+          fi
 
       - name: Build generic watchOS device target
         run: |
