@@ -1,5 +1,5 @@
 New in Old Norse Dictionary 3.1.0 for Mac:
 
 - 1,731 openly licensed photos and drawings of 1,731 Viking Age inscriptions, stored offline inside the app.
-- Click a photo to open it full screen and zoom in. Each picture shows its creator, licence, changes, and source directly below the image.
+- Click a photo to open it full screen, swipe between photos, and zoom in. Each picture shows its creator, licence, changes, and source directly below the image.
 - Inscriptions without a bundled photo link to their museum or Wikimedia Commons page when available, and full photo credits appear in Help > Data and licences.
