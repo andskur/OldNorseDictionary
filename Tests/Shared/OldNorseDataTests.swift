@@ -14,7 +14,6 @@ final class OldNorseDataTests: XCTestCase {
         XCTAssertTrue(cfg.showCarvedFilter)
         XCTAssertTrue(cfg.treatUnknownPOSAsAffixOnlyWithHyphen)
         XCTAssertTrue(cfg.showHeadwordVariantMatchNote)
-        XCTAssertTrue(cfg.checkInscriptionRuneCompleteness)
         XCTAssertEqual(cfg.iosTabs, [.words, .runes, .inscriptions, .saved, .more])
         XCTAssertEqual(cfg.customRunicFontByScriptId["younger-futhark.staveless"], "BabelStoneRunicStaveless")
         XCTAssertEqual(cfg.carvedInRunes.count, 6)
@@ -96,26 +95,41 @@ final class OldNorseDataTests: XCTestCase {
         XCTAssertGreaterThan(atts.attestations.count, 0)
     }
 
-    func testDR42CompleteRunesAndIR1IncompleteFallback() async throws {
+    func testFullInscriptionRunesNotesAndReasons() async throws {
         let service = try EngineService.loadFromBundle(config: OldNorseConfig.current)
         let allIns = try await service.inscriptions().inscriptions
         XCTAssertEqual(allIns.count, 6164)
 
-        let dr42 = try XCTUnwrap(allIns.first { $0.signum == "DR 42" })
-        let dr42Runes = try XCTUnwrap(dr42.runes)
-        XCTAssertTrue(
-            InscriptionRuneCompleteness.isComplete(transliteration: dr42.transliteration, runes: dr42Runes),
-            "DR 42 should be complete"
-        )
+        let u19 = try await service.inscription("U 19")
+        XCTAssertEqual(u19.runes, "᛬ ᚠᚱᛂᚤᛋᛏᛁᚾ ᛬ ᚱᛂᛁᛋᛏᛁ ᛬ ᛋᛏᛂᛁᚾ ᛬ ᚦᛂᚾᛋᛅ ᛬ ᛂᚠᛏᛁᛦ ᛬ ᚼᛅᚦᛋᚴᛅ ᛬ ᚠᛅᚦᚢᚱ ᛋᛁᚾ ᛬")
+        XCTAssertFalse((u19.runesNote ?? "").isEmpty)
 
-        let ir1 = try XCTUnwrap(allIns.first { $0.signum == "IR 1" })
-        XCTAssertFalse(
-            InscriptionRuneCompleteness.isComplete(transliteration: ir1.transliteration, runes: ir1.runes),
-            "IR 1 should be flagged incomplete"
-        )
+        let ir1 = try await service.inscription("IR 1")
+        XCTAssertEqual(ir1.runes, "ᛏᚬᛘᚾᛅᛚ ᛋᛂᛚᛋᚼᚬᚠᚬᚦ ᛅ ᛋᚬᛂᚱᚦ ᚦᛂᛏᛅ")
+        XCTAssertFalse((ir1.runesNote ?? "").isEmpty)
+
+        let u11 = try await service.inscription("U 11")
+        XCTAssertTrue((u11.runes ?? "").contains("ᛚᛁᛏᚢ ᛬ ᚱᛁᛋ… …- ᛬ ᚦᛅᚢᚾ ᛬ ᚼᛁᚬᚾ ᛬ ᛂᚠᛏᛁᛦ …ᚴ ᛬ ᛘᛂᚱᚴᛁ"))
+        XCTAssertFalse((u11.runesNote ?? "").isEmpty)
+
+        let dr42 = try await service.inscription("DR 42")
+        XCTAssertFalse((dr42.runes ?? "").isEmpty)
+        XCTAssertFalse((dr42.runesNote ?? "").isEmpty)
+
+        let nb459 = try await service.inscription("N B459")
+        XCTAssertNil(nb459.runes)
+        XCTAssertEqual(nb459.runesReason, "contains_latin_letters")
+        XCTAssertEqual(AppFormatting.formatNoRunesReason(nb459.runesReason), "Carved in Latin letters.")
+
+        let noCertain = try XCTUnwrap(allIns.first { $0.runesReason == "no_certain_runes" })
+        XCTAssertNil(noCertain.runes)
+        XCTAssertEqual(AppFormatting.formatNoRunesReason(noCertain.runesReason), "No rune is read with certainty.")
+
+        let hs14 = try await service.inscription("Hs 14")
+        XCTAssertEqual(hs14.runeVariant, ["staveless"])
         XCTAssertEqual(
-            InscriptionRuneCompleteness.incompleteNotice,
-            "Some runes of this inscription can't be shown yet."
+            OldNorseConfig.current.inscriptionRunicFontName(runeVariant: hs14.runeVariant),
+            "BabelStoneRunicStaveless"
         )
     }
 

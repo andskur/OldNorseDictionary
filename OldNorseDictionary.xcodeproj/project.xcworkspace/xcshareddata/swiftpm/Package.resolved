@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/andskur/wurda-dictionary-ui.git",
       "state" : {
-        "revision" : "bb5789915062f1938991fa1f545ac4f1736f4970",
-        "version" : "1.1.1"
+        "revision" : "ca72da97b6882652ab24c914c8bd2d25a399818c",
+        "version" : "2.0.0"
       }
     },
     {
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/andskur/wurda-swift.git",
       "state" : {
-        "revision" : "471bba0e3fc85cc7211e8a1ffd3474ae1cd76182",
-        "version" : "0.12.0"
+        "revision" : "95bfe325b725be170ec367cac5c0e82a362f9c8f",
+        "version" : "0.14.0"
       }
     }
   ],
