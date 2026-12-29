@@ -165,6 +165,16 @@ final class OldNorseDataTests: XCTestCase {
         XCTAssertEqual(summary.linksOnlyCount, 3599)
         XCTAssertEqual(store.bundledPhotoIDs.count, 2536)
         XCTAssertEqual(store.thumbnailURLs.count, 2536)
+        XCTAssertEqual(store.defaultThumbnailKinds.count, 6164)
+        XCTAssertEqual(store.defaultThumbnailKind(for: "dr-1"), .stone)
+        XCTAssertEqual(store.defaultThumbnailKind(for: "n-611"), .wood)
+        XCTAssertEqual(store.defaultThumbnailKind(for: "g-388"), .metal)
+        XCTAssertEqual(store.defaultThumbnailKind(for: "n-469"), .other)
+        XCTAssertEqual(store.defaultThumbnailKind(for: "unknown-id"), .other)
+        XCTAssertEqual(store.defaultThumbnailKinds.values.filter { $0 == .stone }.count, 2866)
+        XCTAssertEqual(store.defaultThumbnailKinds.values.filter { $0 == .wood }.count, 1634)
+        XCTAssertEqual(store.defaultThumbnailKinds.values.filter { $0 == .metal }.count, 454)
+        XCTAssertEqual(store.defaultThumbnailKinds.values.filter { $0 == .other }.count, 1210)
 
         for id in ["dr-42", "u-316", "dr-104", "g-1", "gr-1"] {
             if case .photos(let list) = await store.content(for: id) {

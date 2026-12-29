@@ -2,5 +2,5 @@ New in Old Norse Dictionary 3.2.0 for Mac:
 
 - Every readable inscription now shows its runes, with a short plain note when runes cannot be shown.
 - 805 new openly licensed photos and drawings of medieval and Gotland inscriptions, bringing the offline collection to 2,536 inscriptions.
-- Inscriptions and linked word pages now show a square photo thumbnail on the left of each row, with a quiet empty tile when no photo is bundled.
+- Inscriptions and linked word pages now show a square photo thumbnail on the left of each row, with a quiet default drawing when no photo is bundled.
 - Filter inscriptions with "With photo" to show only inscriptions that include a bundled photo or drawing.
