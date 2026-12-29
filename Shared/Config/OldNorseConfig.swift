@@ -176,7 +176,6 @@ enum OldNorseConfig {
         appSourceURL: URL(string: "https://github.com/andskur/OldNorseDictionary")!,
         wordPageSectionOrder: .etymologyBeforeDescendants,
         showExternalWebLinks: true,
-        checkInscriptionRuneCompleteness: true,
         showTranslationCard: true,
         showNormalizedReadingCard: true,
         showWordVariantRunes: true,

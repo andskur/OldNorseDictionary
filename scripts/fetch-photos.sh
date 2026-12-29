@@ -2,13 +2,13 @@
 set -euo pipefail
 
 # Prepares Resources/Photos/ from the pinned wurda-inscriptions photo release
-# using the shared script in wurda-dictionary-ui (pinned to 1.1.1). Photos are gitignored.
+# using the shared script in wurda-dictionary-ui (pinned to 2.0.0). Photos are gitignored.
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPO_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 PACKS_DIR="${WURDA_PACKS_DIR:-${REPO_ROOT}/Resources/Packs}"
 OUT_DIR="${WURDA_PHOTOS_DIR:-${REPO_ROOT}/Resources/Photos}"
-UI_TAG="1.1.1"
+UI_TAG="2.0.0"
 TOOL_DIR="${WURDA_UI_PACKAGE_DIR:-${REPO_ROOT}/.build/wurda-dictionary-ui-${UI_TAG}}"
 VENV_DIR="${WURDA_PHOTOS_VENV:-${REPO_ROOT}/.build/photos-venv}"
 ARCHIVE_CACHE="${WURDA_PHOTOS_ARCHIVE_CACHE:-${REPO_ROOT}/.build/photos-archive}"
