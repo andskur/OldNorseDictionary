@@ -148,9 +148,9 @@ enum OldNorseConfig {
             ),
         ],
         photosCredit: AppConfig.PhotosCredit(
-            summary: "All bundled photos and drawings are resized to at most 800 px and stored offline as AVIF inside this app on iPhone, iPad, and Mac. No photos are loaded from a network. Each picture is in the public domain or under a Creative Commons licence, and its page lists the creator, licence, changes, and source.",
-            collectionTitle: "Inscription photo collection (photos-2026.12.25-5)",
-            collectionURL: URL(string: "https://github.com/andskur/wurda-inscriptions/releases/tag/photos-2026.12.25-5")!,
+            summary: "All bundled photos, drawings, and list thumbnails are stored offline as AVIF inside this app on iPhone, iPad, and Mac (full pictures resized to at most 800 px, thumbnails 200 px square). No photos are loaded from a network. Each picture is in the public domain or under a Creative Commons licence, and its page lists the creator, licence, changes, and source.",
+            collectionTitle: "Inscription photo collection (photos-2026.12.28-2)",
+            collectionURL: URL(string: "https://github.com/andskur/wurda-inscriptions/releases/tag/photos-2026.12.28-2")!,
             sources: [
                 AppConfig.PhotosCredit.SourceLink(name: "Swedish National Heritage Board (Riksantikvarieämbetet)", url: URL(string: "https://pub.raa.se/")!),
                 AppConfig.PhotosCredit.SourceLink(name: "National Museum of Denmark (Nationalmuseet)", url: URL(string: "https://samlinger.natmus.dk/")!),

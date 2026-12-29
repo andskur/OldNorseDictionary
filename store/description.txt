@@ -4,8 +4,8 @@ Search 30,737 Old Norse headwords by English meaning, Old Norse spelling, inflec
 
 Features:
 - 30,737 Old Norse words and 1,512 Old Gutnish words from Gotland
-- 6,164 runic inscriptions across Viking Age, medieval, and Gotland corpora, searchable by place, number, text, or country
-- 1,731 openly licensed photos and drawings of 1,731 Viking Age inscriptions stored offline inside the app on iPhone, iPad, and Mac (not included in the Apple Watch app)
+- 6,164 runic inscriptions across Viking Age, medieval, and Gotland corpora, searchable by place, number, text, or region, with a "With photo" filter
+- 2,536 openly licensed photos and drawings of 2,536 Viking Age, medieval, and Gotland inscriptions with list thumbnails, stored offline inside the app on iPhone, iPad, and Mac (not included in the Apple Watch app)
 - Write and read Younger Futhark (long-branch, short-twig, and staveless) and medieval runes with a rune keyboard
 - Word of the day drawn from carved runic inscriptions
 - Alliteration and rhyme helper

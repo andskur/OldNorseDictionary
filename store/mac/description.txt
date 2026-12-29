@@ -4,8 +4,8 @@ Built natively for Apple silicon and Intel Macs, sandboxed, and completely offli
 
 Features:
 - 30,737 Old Norse words (Wiktionary and Zoëga 1910) and 1,512 Old Gutnish words (Pipping 1905-1907)
-- 6,164 searchable runic inscriptions filtered by Viking Age, Medieval, Gotland, and country
-- 1,731 openly licensed photos and drawings of 1,731 Viking Age inscriptions stored offline inside the app
+- 6,164 searchable runic inscriptions filtered by Viking Age, Medieval, Gotland, region, and "With photo"
+- 2,536 openly licensed photos and drawings of 2,536 Viking Age, medieval, and Gotland inscriptions with list thumbnails, stored offline inside the app
 - Write and read Younger Futhark (long-branch, short-twig, staveless) and medieval runes
 - Paradigm tables with and without the definite article
 - Side-by-side Compare, Drafts, Verse helper, and Word of the day
