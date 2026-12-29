@@ -160,13 +160,16 @@ final class OldNorseDataTests: XCTestCase {
             subdirectory: OldNorseConfig.current.photosSubdirectory
         )
         let summary = try XCTUnwrap(store.summary)
-        XCTAssertEqual(summary.photoCount, 1731)
-        XCTAssertEqual(summary.inscriptionsWithPhotosCount, 1731)
-        XCTAssertEqual(summary.linksOnlyCount, 1648)
+        XCTAssertEqual(summary.photoCount, 2536)
+        XCTAssertEqual(summary.inscriptionsWithPhotosCount, 2536)
+        XCTAssertEqual(summary.linksOnlyCount, 3599)
+        XCTAssertEqual(store.bundledPhotoIDs.count, 2536)
+        XCTAssertEqual(store.thumbnailURLs.count, 2536)
 
-        for id in ["dr-42", "u-316"] {
+        for id in ["dr-42", "u-316", "dr-104", "g-1", "gr-1"] {
             if case .photos(let list) = await store.content(for: id) {
                 XCTAssertEqual(list.count, 1, "Expected 1 photo for \(id)")
+                XCTAssertNotNil(store.thumbnailURL(for: id), "Expected thumbnail for \(id)")
                 let caption = InscriptionPhotoCaptionBuilder.caption(for: list[0].photo)
                 let links = caption.runs.compactMap(\.link)
                 XCTAssertTrue(links.contains(list[0].photo.licenceURL))
@@ -187,6 +190,8 @@ final class OldNorseDataTests: XCTestCase {
         }
 
         for id in ["ol-7", "u-933", "u-938", "u-939", "u-940"] {
+            XCTAssertFalse(store.bundledPhotoIDs.contains(id), "Remote-only \(id) must not be in bundledPhotoIDs")
+            XCTAssertNil(store.thumbnailURL(for: id), "Remote-only \(id) must not have a local thumbnail")
             if case .linkOnly(let link) = await store.content(for: id) {
                 XCTAssertEqual(link.reason, .notBundled, "Expected .notBundled for \(id)")
                 XCTAssertEqual(link.label, "Wikimedia Commons", "Expected Wikimedia Commons for \(id)")
@@ -199,15 +204,6 @@ final class OldNorseDataTests: XCTestCase {
                 XCTFail("Expected Wikimedia linkOnly for \(id)")
             }
         }
-
-        let gotlandContent = await store.content(for: "g-1")
-        XCTAssertEqual(gotlandContent, .none)
-
-        let service = try EngineService.loadFromBundle(config: OldNorseConfig.current)
-        let allIns = try await service.inscriptions().inscriptions
-        let medievalIns = try XCTUnwrap(allIns.first { $0.corpus == "medieval" })
-        let medievalContent = await store.content(for: medievalIns.id)
-        XCTAssertEqual(medievalContent, .none)
     }
     #endif
 
