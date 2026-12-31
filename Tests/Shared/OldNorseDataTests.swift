@@ -22,7 +22,7 @@ final class OldNorseDataTests: XCTestCase {
         } else {
             XCTFail("Expected fixedList wordOfTheDayStrategy")
         }
-        XCTAssertEqual(cfg.fontCredits.count, 5)
+        XCTAssertEqual(cfg.fontCredits.count, 6)
         XCTAssertEqual(cfg.additionalDictionaryCredits.count, 2)
     }
 
