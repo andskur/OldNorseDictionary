@@ -20,7 +20,7 @@ final class OldNorseWatchTests: XCTestCase {
     func testWatchMetadataAndFivePackMemoryAndLaunch() async throws {
         let bundle = Bundle.main
         XCTAssertEqual(bundle.bundleIdentifier, "Andskur.OldNorseDictionary.watchkitapp")
-        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String, "3.2.0")
+        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String, "3.2.1")
         XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String, "10")
         XCTAssertEqual(bundle.object(forInfoDictionaryKey: "WKCompanionAppBundleIdentifier") as? String, "Andskur.OldNorseDictionary")
         XCTAssertNotNil(bundle.url(forResource: "PrivacyInfo", withExtension: "xcprivacy"))
