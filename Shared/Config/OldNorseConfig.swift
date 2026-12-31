@@ -160,7 +160,7 @@ enum OldNorseConfig {
         ),
         appLicenseSummary: "Old Norse Dictionary, wurda-dictionary-ui, and wurda-design are released under the MIT License. wurda-swift is released under the Mozilla Public License 2.0 (MPL-2.0).",
         fontCredits: [
-            AppConfig.FontCredit(name: "Wurda Runes", copyright: "Copyright (c) Wurda contributors (MIT License)."),
+            AppConfig.FontCredit(name: "Wurda Runes", copyright: "Copyright (c) Wurda contributors (MIT License).", licenseName: "MIT License"),
             AppConfig.FontCredit(name: "Inter v4.1", copyright: "Copyright (c) 2016 The Inter Project Authors."),
             AppConfig.FontCredit(name: "Source Serif 4 (4.005R)", copyright: "Copyright 2014 - 2023 Adobe, with Reserved Font Name 'Source'."),
             AppConfig.FontCredit(name: "Noto Sans Runic v2.002", copyright: "Copyright 2022 The Noto Project Authors."),
