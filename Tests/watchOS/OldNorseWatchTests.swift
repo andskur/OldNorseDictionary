@@ -20,14 +20,18 @@ final class OldNorseWatchTests: XCTestCase {
     func testWatchMetadataAndFivePackMemoryAndLaunch() async throws {
         let bundle = Bundle.main
         XCTAssertEqual(bundle.bundleIdentifier, "Andskur.OldNorseDictionary.watchkitapp")
-        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String, "3.2.1")
-        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String, "11")
+        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String, "3.3.0")
+        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String, "12")
         XCTAssertEqual(bundle.object(forInfoDictionaryKey: "WKCompanionAppBundleIdentifier") as? String, "Andskur.OldNorseDictionary")
         XCTAssertNotNil(bundle.url(forResource: "PrivacyInfo", withExtension: "xcprivacy"))
         XCTAssertNotNil(bundle.url(forResource: "BabelStoneRunicStaveless", withExtension: "ttf", subdirectory: "Fonts"))
         XCTAssertNil(bundle.url(forResource: "photos", withExtension: "json", subdirectory: "Photos"))
+        XCTAssertNil(bundle.url(forResource: "outline", withExtension: "json", subdirectory: "Map"))
+        XCTAssertNil(bundle.url(forResource: "points", withExtension: "json", subdirectory: "Map"))
+        XCTAssertNil(bundle.url(forResource: "facets", withExtension: "json", subdirectory: "Map"))
         if let resURL = bundle.resourceURL {
             XCTAssertFalse(FileManager.default.fileExists(atPath: resURL.appendingPathComponent("Photos").path))
+            XCTAssertFalse(FileManager.default.fileExists(atPath: resURL.appendingPathComponent("Map").path))
         }
 
         let beforeMB = Self.physFootprintMB()

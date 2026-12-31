@@ -4,7 +4,7 @@ Built natively for Apple silicon and Intel Macs, sandboxed, and completely offli
 
 Features:
 - 30,737 Old Norse words (Wiktionary and Zoëga 1910) and 1,512 Old Gutnish words (Pipping 1905-1907)
-- 6,164 searchable runic inscriptions filtered by Viking Age, Medieval, Gotland, region, and "With photo"
+- 6,164 searchable runic inscriptions across Viking Age, Medieval, and Gotland, with an offline map, filters for region, object, material, runes and more, and "With photo"
 - 2,536 openly licensed photos and drawings of 2,536 Viking Age, medieval, and Gotland inscriptions with list thumbnails, stored offline inside the app
 - Write and read Younger Futhark (long-branch, short-twig, staveless) and medieval runes
 - Paradigm tables with and without the definite article
@@ -14,4 +14,4 @@ Features:
 
 No account, no tracking, no ads, no network requests.
 
-Data credits: English Wiktionary via kaikki.org (CC BY-SA 4.0), Geir T. Zoëga (1910, public domain), Hugo Pipping (1905-1907, public domain; English translations CC BY-SA 4.0), and the Scandinavian Runic-text Database, Uppsala University (ODbL). Inscription photos: Swedish National Heritage Board, National Museum of Denmark, Swedish History Museum, and Wikimedia Commons (Public domain, Public Domain Mark 1.0, CC0 1.0, CC BY 2.0/2.5/3.0/4.0, CC BY-SA 2.0/2.5/3.0/4.0).
+Data credits: English Wiktionary via kaikki.org (CC BY-SA 4.0), Geir T. Zoëga (1910, public domain), Hugo Pipping (1905-1907, public domain; English translations CC BY-SA 4.0), and the Scandinavian Runic-text Database, Uppsala University (ODbL). Inscription photos: Swedish National Heritage Board, National Museum of Denmark, Swedish History Museum, and Wikimedia Commons (Public domain, Public Domain Mark 1.0, CC0 1.0, CC BY 2.0/2.5/3.0/4.0, CC BY-SA 2.0/2.5/3.0/4.0). Map outline: Natural Earth (public domain). Find places: Rundata (ODbL 1.0 / DbCL 1.0); towns and sites: Wikidata (CC0). Filter data: derived from Rundata (ODbL 1.0 / DbCL 1.0) and RuneS (CC BY-SA 4.0).

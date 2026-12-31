@@ -38,6 +38,16 @@
                ReferencedContainer = "container:OldNorseDictionary.xcodeproj">
             </BuildableReference>
          </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "910000000000000000000001"
+               BuildableName = "OldNorseDictionaryUITests.xctest"
+               BlueprintName = "OldNorseDictionaryUITests"
+               ReferencedContainer = "container:OldNorseDictionary.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction

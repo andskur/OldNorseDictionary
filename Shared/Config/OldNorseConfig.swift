@@ -35,6 +35,7 @@ enum OldNorseConfig {
         customRunicFontByScriptId: ["younger-futhark.staveless": "BabelStoneRunicStaveless"],
         packsSubdirectory: "Packs",
         photosSubdirectory: "Photos",
+        mapSubdirectory: "Map",
         lexiconPackPrefixes: ["wurda-lexicon-non-", "wurda-lexicon-gmq-ogt-"],
         inscriptionsPackPrefixes: [
             "wurda-inscriptions-viking-age-",

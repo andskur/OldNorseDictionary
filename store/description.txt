@@ -4,7 +4,7 @@ Search 30,737 Old Norse headwords by English meaning, Old Norse spelling, inflec
 
 Features:
 - 30,737 Old Norse words and 1,512 Old Gutnish words from Gotland
-- 6,164 runic inscriptions across Viking Age, medieval, and Gotland corpora, searchable by place, number, text, or region, with a "With photo" filter
+- 6,164 runic inscriptions across Viking Age, medieval, and Gotland corpora, searchable by place, number, or text, with an offline map, filters for region, object, material, runes and more, and a "With photo" filter
 - 2,536 openly licensed photos and drawings of 2,536 Viking Age, medieval, and Gotland inscriptions with list thumbnails, stored offline inside the app on iPhone, iPad, and Mac (not included in the Apple Watch app)
 - Write and read Younger Futhark (long-branch, short-twig, and staveless) and medieval runes with a rune keyboard
 - Word of the day drawn from carved runic inscriptions
@@ -15,4 +15,4 @@ Features:
 
 Completely offline. No account, no tracking, no ads, no subscriptions.
 
-Data credits: English Wiktionary via kaikki.org (CC BY-SA 4.0), Geir T. Zoëga (1910, public domain), Hugo Pipping (1905-1907, public domain; English translations CC BY-SA 4.0), and the Scandinavian Runic-text Database, Uppsala University (ODbL). Inscription photos: Swedish National Heritage Board, National Museum of Denmark, Swedish History Museum, and Wikimedia Commons (Public domain, Public Domain Mark 1.0, CC0 1.0, CC BY 2.0/2.5/3.0/4.0, CC BY-SA 2.0/2.5/3.0/4.0).
+Data credits: English Wiktionary via kaikki.org (CC BY-SA 4.0), Geir T. Zoëga (1910, public domain), Hugo Pipping (1905-1907, public domain; English translations CC BY-SA 4.0), and the Scandinavian Runic-text Database, Uppsala University (ODbL). Inscription photos: Swedish National Heritage Board, National Museum of Denmark, Swedish History Museum, and Wikimedia Commons (Public domain, Public Domain Mark 1.0, CC0 1.0, CC BY 2.0/2.5/3.0/4.0, CC BY-SA 2.0/2.5/3.0/4.0). Map outline: Natural Earth (public domain). Find places: Rundata (ODbL 1.0 / DbCL 1.0); towns and sites: Wikidata (CC0). Filter data: derived from Rundata (ODbL 1.0 / DbCL 1.0) and RuneS (CC BY-SA 4.0).
