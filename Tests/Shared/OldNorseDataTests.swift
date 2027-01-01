@@ -303,4 +303,83 @@ final class OldNorseDataTests: XCTestCase {
         XCTAssertEqual(qAcuteIndex, qIndex + 1, "Expected Ǫ́ immediately after Ǫ in \(titles.suffix(5))")
         XCTAssertEqual(hyphenIndex, qAcuteIndex + 1, "Expected - immediately after Ǫ́ in \(titles.suffix(5))")
     }
+
+    #if !os(watchOS)
+    @MainActor
+    func testBundledMapDataLoadsExactCountsAndSteinnWordJump() async throws {
+        let cfg = OldNorseConfig.current
+        XCTAssertEqual(cfg.mapSubdirectory, "Map")
+        XCTAssertEqual(cfg.mapOutlineCredit, "Map outline: Natural Earth (public domain)")
+        XCTAssertTrue(cfg.mapPlacesCredit.contains("Rundata (ODbL 1.0 / DbCL 1.0)"))
+        XCTAssertTrue(cfg.mapPlacesCredit.contains("Wikidata (CC0)"))
+        XCTAssertTrue(cfg.mapFacetsCredit.contains("RuneS (CC BY-SA 4.0)"))
+
+        let gp = try XCTUnwrap(
+            MapDataStore.loadGeometryAndPoints(from: .main, subdirectory: cfg.mapSubdirectory),
+            "Expected bundled outline.json and points.json in Map/"
+        )
+        let facets = try XCTUnwrap(
+            MapDataStore.loadFacets(from: .main, subdirectory: cfg.mapSubdirectory),
+            "Expected bundled facets.json in Map/"
+        )
+        XCTAssertEqual(facets.entries.count, 6164)
+
+        let service = try EngineService.loadFromBundle(config: cfg)
+        let allIns = try await service.inscriptions().inscriptions
+        XCTAssertEqual(allIns.count, 6164)
+
+        let suite = "ond-map-test-\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+
+        let browser = InscriptionsBrowserState(config: cfg, defaults: defaults)
+        browser.configure(
+            inscriptions: allIns,
+            packGeneration: 0,
+            facets: facets,
+            photoIDs: [],
+            points: gp.points,
+            chips: cfg.inscriptionFilterChips
+        )
+
+        // Default chip is Viking Age: 3,400 total / 3,247 mapped
+        XCTAssertEqual(browser.selectedChipKey, "viking-age")
+        XCTAssertEqual(browser.filteredInscriptions.count, 3400)
+        XCTAssertEqual(browser.filteredInscriptions.filter { browser.pointsByID[$0.id] != nil }.count, 3247)
+
+        browser.selectChip("medieval")
+        XCTAssertEqual(browser.filteredInscriptions.count, 2462)
+        XCTAssertEqual(browser.filteredInscriptions.filter { browser.pointsByID[$0.id] != nil }.count, 2387)
+
+        browser.selectChip("gotland-medieval")
+        XCTAssertEqual(browser.filteredInscriptions.count, 302)
+        XCTAssertEqual(browser.filteredInscriptions.filter { browser.pointsByID[$0.id] != nil }.count, 300)
+
+        // Word jump for steinn must clear the age chip so all ages show, then restore Viking Age when dismissed.
+        let steinnAtts = try await service.attestations("non/steinn-1")
+        let steinnIDs = Set(steinnAtts.attestations.map(\.inscriptionId))
+        XCTAssertGreaterThan(steinnIDs.count, 900)
+        let steinnMapped = steinnIDs.filter { browser.pointsByID[$0] != nil }.count
+        print("STEINN_MAP_COUNTS mapped=\(steinnMapped) total=\(steinnIDs.count)")
+
+        browser.selectChip("viking-age")
+        browser.applyJumpRequest(
+            InscriptionsMapJumpRequest(
+                wordFilter: InscriptionsWordFilter(
+                    entryID: "non/steinn-1",
+                    displayLemma: "steinn",
+                    inscriptionIDs: steinnIDs
+                )
+            ),
+            config: cfg
+        )
+        XCTAssertEqual(browser.viewMode, .map)
+        XCTAssertNil(browser.selectedChipKey)
+        XCTAssertEqual(browser.filteredInscriptions.count, steinnIDs.count)
+
+        browser.clearWordFilter(restoreDefaultChip: true)
+        XCTAssertEqual(browser.selectedChipKey, "viking-age")
+        XCTAssertEqual(browser.filteredInscriptions.count, 3400)
+    }
+    #endif
 }

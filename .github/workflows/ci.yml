@@ -74,6 +74,13 @@ jobs:
             exit 1
           fi
 
+      - name: Check no generated map files are committed
+        run: |
+          if git ls-files | grep -E '(^|/)Resources/Map/|(^|/)(outline|points|facets)\.json$'; then
+            echo "::error::Generated map data files must never be committed." >&2
+            exit 1
+          fi
+
       - name: Check no metre checker or name builder references exist
         run: |
           if git grep -inE '\bmetre\b|\bmeter checker\b|\bname builder\b' -- Shared Platforms Tests store; then
@@ -107,6 +114,9 @@ jobs:
       - name: Fetch and prepare inscription photos
         if: steps.photos-cache.outputs.cache-hit != 'true'
         run: ./scripts/fetch-photos.sh
+
+      - name: Fetch and verify offline map data
+        run: ./scripts/fetch-map-data.sh
 
       - name: Build and run unit tests on iPhone Simulator
         run: |
@@ -163,6 +173,9 @@ jobs:
         if: steps.photos-cache.outputs.cache-hit != 'true'
         run: ./scripts/fetch-photos.sh
 
+      - name: Fetch and verify offline map data
+        run: ./scripts/fetch-map-data.sh
+
       - name: Build and run unit tests on macOS
         run: |
           xcodebuild test \
@@ -186,6 +199,9 @@ jobs:
           APP="${DERIVED}/Build/Products/Release/Old Norse Dictionary.app"
           test -f "${APP}/Contents/Resources/Photos/photos.json"
           test -d "${APP}/Contents/Resources/Photos/thumbs"
+          test -f "${APP}/Contents/Resources/Map/outline.json"
+          test -f "${APP}/Contents/Resources/Map/points.json"
+          test -f "${APP}/Contents/Resources/Map/facets.json"
           rm -rf "${DERIVED}"
 
       - name: Verify macOS sandbox entitlements
@@ -264,6 +280,10 @@ jobs:
           WATCH_APP="$(find "${DERIVED}/Build/Products" -maxdepth 2 -name '*.app' | head -n 1)"
           if [[ -n "${WATCH_APP}" && -e "${WATCH_APP}/Photos" ]]; then
             echo "::error::Watch app must not contain inscription photos." >&2
+            exit 1
+          fi
+          if [[ -n "${WATCH_APP}" && ( -e "${WATCH_APP}/Map" || -e "${WATCH_APP}/outline.json" || -e "${WATCH_APP}/points.json" || -e "${WATCH_APP}/facets.json" ) ]]; then
+            echo "::error::Watch app must not contain map data." >&2
             exit 1
           fi
           rm -rf "${DERIVED}"

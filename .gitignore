@@ -15,4 +15,6 @@ Resources/Packs/*.wpk.minisig
 Resources/Packs/word-index.json
 Resources/Packs/*.tmp*
 Resources/Photos/
+Resources/Map/
 .build/photos-venv/
+.build/map-cache/

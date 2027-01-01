@@ -8,10 +8,13 @@ final class OldNorseMacTests: XCTestCase {
         let bundle = Bundle.main
         XCTAssertEqual(bundle.bundleIdentifier, "Andskur.OldNorseDictionary")
         XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String, "Old Norse Dictionary")
-        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String, "3.2.1")
-        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String, "11")
+        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String, "3.3.0")
+        XCTAssertEqual(bundle.object(forInfoDictionaryKey: "CFBundleVersion") as? String, "12")
         XCTAssertNotNil(bundle.url(forResource: "BabelStoneRunicStaveless", withExtension: "ttf", subdirectory: "Fonts"))
         XCTAssertNotNil(bundle.url(forResource: "PrivacyInfo", withExtension: "xcprivacy"))
+        XCTAssertNotNil(bundle.url(forResource: "outline", withExtension: "json", subdirectory: "Map"))
+        XCTAssertNotNil(bundle.url(forResource: "points", withExtension: "json", subdirectory: "Map"))
+        XCTAssertNotNil(bundle.url(forResource: "facets", withExtension: "json", subdirectory: "Map"))
     }
 
     @MainActor

@@ -67,6 +67,7 @@
 		FB0000000000000000000012 /* OldNorseDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000002 /* OldNorseDataTests.swift */; };
 		FB0000000000000000000021 /* OldNorseMacTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000003 /* OldNorseMacTests.swift */; };
 		FB0000000000000000000031 /* OldNorseWatchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000004 /* OldNorseWatchTests.swift */; };
+		980000000000000000000001 /* InscriptionsMapUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 990000000000000000000001 /* InscriptionsMapUITests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -155,6 +156,7 @@
 		FA0000000000000000000002 /* OldNorseDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/Shared/OldNorseDataTests.swift; sourceTree = "<group>"; };
 		FA0000000000000000000003 /* OldNorseMacTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/macOS/OldNorseMacTests.swift; sourceTree = "<group>"; };
 		FA0000000000000000000004 /* OldNorseWatchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/watchOS/OldNorseWatchTests.swift; sourceTree = "<group>"; };
+		990000000000000000000001 /* InscriptionsMapUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OldNorseDictionaryUITests/InscriptionsMapUITests.swift; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -307,6 +309,7 @@
 		930000000000000000000001 /* OldNorseDictionaryUITests */ = {
 			isa = PBXGroup;
 			children = (
+				990000000000000000000001 /* InscriptionsMapUITests.swift */,
 			);
 			name = OldNorseDictionaryUITests;
 			sourceTree = "<group>";
@@ -372,6 +375,24 @@
 			productName = OldNorseDictionaryTests;
 			productReference = AC0000000000000000000002 /* OldNorseDictionaryTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		910000000000000000000001 /* OldNorseDictionaryUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 960000000000000000000001 /* Build configuration list for PBXNativeTarget "OldNorseDictionaryUITests" */;
+			buildPhases = (
+				940000000000000000000001 /* Sources */,
+				940000000000000000000002 /* Frameworks */,
+				940000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				950000000000000000000001 /* PBXTargetDependency */,
+			);
+			name = OldNorseDictionaryUITests;
+			productName = OldNorseDictionaryUITests;
+			productReference = 920000000000000000000001 /* OldNorseDictionaryUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 		AB0000000000000000000003 /* OldNorseDictionaryMac */ = {
 			isa = PBXNativeTarget;
@@ -475,6 +496,10 @@
 						CreatedOnToolsVersion = 27.0;
 						TestTargetID = AB0000000000000000000001;
 					};
+					910000000000000000000001 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = AB0000000000000000000001;
+					};
 					AB0000000000000000000003 = {
 						CreatedOnToolsVersion = 27.0;
 					};
@@ -511,6 +536,7 @@
 			targets = (
 				AB0000000000000000000001 /* OldNorseDictionary */,
 				AB0000000000000000000002 /* OldNorseDictionaryTests */,
+				910000000000000000000001 /* OldNorseDictionaryUITests */,
 				AB0000000000000000000003 /* OldNorseDictionaryMac */,
 				AB0000000000000000000004 /* OldNorseDictionaryMacTests */,
 				AB0000000000000000000005 /* OldNorseDictionaryWatch */,
@@ -591,7 +617,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "set -eu\nSRC=\"${SRCROOT}/Resources/Packs\"\nDST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Packs\"\nif [ -d \"${SRC}\" ]; then\n  rm -rf \"${DST}\"\n  mkdir -p \"${DST}\"\n  for f in \"${SRC}\"/*.wpk \"${SRC}\"/*.wpk.minisig \"${SRC}\"/word-index.json; do\n    if [ -f \"$f\" ]; then\n      cp -f \"$f\" \"${DST}/\"\n    fi\n  done\nfi\nFONT_SRC=\"${SRCROOT}/Shared/Resources/Fonts\"\nFONT_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fonts\"\nif [ -d \"${FONT_SRC}\" ]; then\n  mkdir -p \"${FONT_DST}\"\n  cp -f \"${FONT_SRC}\"/*.ttf \"${FONT_DST}/\"\nfi\nPHOTOS_SRC=\"${SRCROOT}/Resources/Photos\"\nPHOTOS_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Photos\"\nif [ -d \"${PHOTOS_SRC}\" ]; then\n  rm -rf \"${PHOTOS_DST}\"\n  mkdir -p \"${PHOTOS_DST}\"\n  cp -R \"${PHOTOS_SRC}/.\" \"${PHOTOS_DST}/\"\nfi\n";
+			shellScript = "set -eu\nSRC=\"${SRCROOT}/Resources/Packs\"\nDST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Packs\"\nif [ -d \"${SRC}\" ]; then\n  rm -rf \"${DST}\"\n  mkdir -p \"${DST}\"\n  for f in \"${SRC}\"/*.wpk \"${SRC}\"/*.wpk.minisig \"${SRC}\"/word-index.json; do\n    if [ -f \"$f\" ]; then\n      cp -f \"$f\" \"${DST}/\"\n    fi\n  done\nfi\nFONT_SRC=\"${SRCROOT}/Shared/Resources/Fonts\"\nFONT_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fonts\"\nif [ -d \"${FONT_SRC}\" ]; then\n  mkdir -p \"${FONT_DST}\"\n  cp -f \"${FONT_SRC}\"/*.ttf \"${FONT_DST}/\"\nfi\nPHOTOS_SRC=\"${SRCROOT}/Resources/Photos\"\nPHOTOS_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Photos\"\nif [ -d \"${PHOTOS_SRC}\" ]; then\n  rm -rf \"${PHOTOS_DST}\"\n  mkdir -p \"${PHOTOS_DST}\"\n  cp -R \"${PHOTOS_SRC}/.\" \"${PHOTOS_DST}/\"\nfi\nMAP_SRC=\"${SRCROOT}/Resources/Map\"\nMAP_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Map\"\nif [ -d \"${MAP_SRC}\" ]; then\n  rm -rf \"${MAP_DST}\"\n  mkdir -p \"${MAP_DST}\"\n  for f in outline.json points.json facets.json; do\n    if [ -f \"${MAP_SRC}/$f\" ]; then\n      cp -f \"${MAP_SRC}/$f\" \"${MAP_DST}/\"\n    fi\n  done\nfi\n";
 		};
 		AD0000000000000000000024 /* Copy Verified Packs */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -606,7 +632,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "set -eu\nSRC=\"${SRCROOT}/Resources/Packs\"\nDST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Packs\"\nif [ -d \"${SRC}\" ]; then\n  rm -rf \"${DST}\"\n  mkdir -p \"${DST}\"\n  for f in \"${SRC}\"/*.wpk \"${SRC}\"/*.wpk.minisig \"${SRC}\"/word-index.json; do\n    if [ -f \"$f\" ]; then\n      cp -f \"$f\" \"${DST}/\"\n    fi\n  done\nfi\nFONT_SRC=\"${SRCROOT}/Shared/Resources/Fonts\"\nFONT_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fonts\"\nif [ -d \"${FONT_SRC}\" ]; then\n  mkdir -p \"${FONT_DST}\"\n  cp -f \"${FONT_SRC}\"/*.ttf \"${FONT_DST}/\"\nfi\nPHOTOS_SRC=\"${SRCROOT}/Resources/Photos\"\nPHOTOS_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Photos\"\nif [ -d \"${PHOTOS_SRC}\" ]; then\n  rm -rf \"${PHOTOS_DST}\"\n  mkdir -p \"${PHOTOS_DST}\"\n  cp -R \"${PHOTOS_SRC}/.\" \"${PHOTOS_DST}/\"\nfi\n";
+			shellScript = "set -eu\nSRC=\"${SRCROOT}/Resources/Packs\"\nDST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Packs\"\nif [ -d \"${SRC}\" ]; then\n  rm -rf \"${DST}\"\n  mkdir -p \"${DST}\"\n  for f in \"${SRC}\"/*.wpk \"${SRC}\"/*.wpk.minisig \"${SRC}\"/word-index.json; do\n    if [ -f \"$f\" ]; then\n      cp -f \"$f\" \"${DST}/\"\n    fi\n  done\nfi\nFONT_SRC=\"${SRCROOT}/Shared/Resources/Fonts\"\nFONT_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Fonts\"\nif [ -d \"${FONT_SRC}\" ]; then\n  mkdir -p \"${FONT_DST}\"\n  cp -f \"${FONT_SRC}\"/*.ttf \"${FONT_DST}/\"\nfi\nPHOTOS_SRC=\"${SRCROOT}/Resources/Photos\"\nPHOTOS_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Photos\"\nif [ -d \"${PHOTOS_SRC}\" ]; then\n  rm -rf \"${PHOTOS_DST}\"\n  mkdir -p \"${PHOTOS_DST}\"\n  cp -R \"${PHOTOS_SRC}/.\" \"${PHOTOS_DST}/\"\nfi\nMAP_SRC=\"${SRCROOT}/Resources/Map\"\nMAP_DST=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/Map\"\nif [ -d \"${MAP_SRC}\" ]; then\n  rm -rf \"${MAP_DST}\"\n  mkdir -p \"${MAP_DST}\"\n  for f in outline.json points.json facets.json; do\n    if [ -f \"${MAP_SRC}/$f\" ]; then\n      cp -f \"${MAP_SRC}/$f\" \"${MAP_DST}/\"\n    fi\n  done\nfi\n";
 		};
 		AD0000000000000000000034 /* Copy Verified Packs */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -685,6 +711,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				980000000000000000000001 /* InscriptionsMapUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -761,7 +788,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				ENABLE_PREVIEWS = YES;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -771,7 +798,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -792,7 +819,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				ENABLE_PREVIEWS = YES;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = NO;
@@ -802,7 +829,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -822,11 +849,11 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -843,11 +870,11 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -863,11 +890,11 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -884,11 +911,11 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -910,7 +937,7 @@
 				CODE_SIGN_ENTITLEMENTS = Platforms/macOS/OldNorseDictionaryMac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
@@ -921,7 +948,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary;
 				PRODUCT_MODULE_NAME = OldNorseDictionaryMac;
 				PRODUCT_NAME = "Old Norse Dictionary";
@@ -942,7 +969,7 @@
 				CODE_SIGN_ENTITLEMENTS = Platforms/macOS/OldNorseDictionaryMac.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
@@ -953,7 +980,7 @@
 					"@executable_path/Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary;
 				PRODUCT_MODULE_NAME = OldNorseDictionaryMac;
 				PRODUCT_NAME = "Old Norse Dictionary";
@@ -970,11 +997,11 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryMacTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
@@ -990,11 +1017,11 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionaryMacTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = macosx;
@@ -1012,7 +1039,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				ENABLE_PREVIEWS = YES;
 				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
@@ -1022,7 +1049,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp;
 				PRODUCT_NAME = OldNorseDictionaryWatch;
 				SDKROOT = watchos;
@@ -1043,7 +1070,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				ENABLE_PREVIEWS = YES;
 				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
@@ -1053,7 +1080,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp;
 				PRODUCT_NAME = OldNorseDictionaryWatch;
 				SDKROOT = watchos;
@@ -1072,11 +1099,11 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
@@ -1094,11 +1121,11 @@
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 11;
+				CURRENT_PROJECT_VERSION = 12;
 				"EXCLUDED_ARCHS[sdk=watchsimulator*]" = x86_64;
 				GCC_TREAT_WARNINGS_AS_ERRORS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 3.2.1;
+				MARKETING_VERSION = 3.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = Andskur.OldNorseDictionary.watchkitapp.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = watchos;
@@ -1202,7 +1229,7 @@
 			repositoryURL = "https://github.com/andskur/wurda-design.git";
 			requirement = {
 				kind = exactVersion;
-				version = 0.2.0;
+				version = 0.3.0;
 			};
 		};
 		AF0000000000000000000003 /* XCRemoteSwiftPackageReference "wurda-dictionary-ui" */ = {
@@ -1210,7 +1237,7 @@
 			repositoryURL = "https://github.com/andskur/wurda-dictionary-ui.git";
 			requirement = {
 				kind = exactVersion;
-				version = 2.5.0;
+				version = 2.6.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
