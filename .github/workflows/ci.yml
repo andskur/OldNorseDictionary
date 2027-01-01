@@ -132,11 +132,39 @@ jobs:
                       sys.exit(0)
           sys.exit(1)
           ')
-          xcodebuild test \
+          xcrun simctl boot "${sim_id}" 2>/dev/null || true
+          xcodebuild build-for-testing \
             -project OldNorseDictionary.xcodeproj \
             -scheme OldNorseDictionary \
-            -destination "id=${sim_id}" \
+            -destination "platform=iOS Simulator,id=${sim_id}" \
+            -derivedDataPath "${RUNNER_TEMP}/ios-derived-data" \
             CODE_SIGNING_ALLOWED=NO
+          xcrun simctl bootstatus "${sim_id}" -b
+          set -o pipefail
+          if ! xcodebuild test-without-building \
+            -project OldNorseDictionary.xcodeproj \
+            -scheme OldNorseDictionary \
+            -destination "platform=iOS Simulator,id=${sim_id}" \
+            -derivedDataPath "${RUNNER_TEMP}/ios-derived-data" \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee /tmp/ios-test.log; then
+            if grep -Eq "Failed to install or launch the test runner|Failed to get background assertion|Early unexpected exit, operation never finished bootstrapping|The test runner crashed while preparing to run tests|The test runner hung before establishing connection|does not have a process ID|Application has termination assertions" /tmp/ios-test.log; then
+              echo "Retrying iOS tests once after simulator runner launch failure..."
+              xcrun simctl shutdown "${sim_id}" 2>/dev/null || true
+              xcrun simctl erase "${sim_id}"
+              xcrun simctl boot "${sim_id}"
+              xcrun simctl bootstatus "${sim_id}" -b
+              xcodebuild test-without-building \
+                -project OldNorseDictionary.xcodeproj \
+                -scheme OldNorseDictionary \
+                -destination "platform=iOS Simulator,id=${sim_id}" \
+                -derivedDataPath "${RUNNER_TEMP}/ios-derived-data" \
+                CODE_SIGNING_ALLOWED=NO
+            else
+              xcrun simctl shutdown "${sim_id}" 2>/dev/null || true
+              exit 1
+            fi
+          fi
+          xcrun simctl shutdown "${sim_id}" 2>/dev/null || true
 
       - name: Build generic iOS device target with embedded Watch app
         run: |
