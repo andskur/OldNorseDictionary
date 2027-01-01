@@ -1237,7 +1237,7 @@
 			repositoryURL = "https://github.com/andskur/wurda-dictionary-ui.git";
 			requirement = {
 				kind = exactVersion;
-				version = 2.6.1;
+				version = 2.6.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
